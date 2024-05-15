@@ -10,7 +10,9 @@ $SearchWeb
 $SelectAll                                         <M-A>
 $Undo                                              <M-Z>
 <anonymous-group-0>
+<anonymous-group-10>
 <anonymous-group-1>
+<anonymous-group-2>
 <anonymous-group-3>
 <anonymous-group-4>
 <anonymous-group-5>
@@ -20,28 +22,26 @@ $Undo                                              <M-Z>
 <anonymous-group-9>
 About
 Actions.ActionsPlugin.GenerateToString
-ActivateBeanValidationToolWindow
+ActivateAIAssistantToolWindow
 ActivateBookmarksToolWindow                        <M-2>
-ActivateCommit_GuestToolWindow
+ActivateBuildToolWindow
+ActivateCheckStyleToolWindow
 ActivateCommitToolWindow                           <M-0>
+ActivateCoverageToolWindow
 ActivateDatabaseChangesToolWindow
 ActivateDatabaseToolWindow
 ActivateDebugToolWindow                            <M-5>
-ActivateDependenciesToolWindow
-ActivateDependencyCheckerToolWindow
-Activatedocumentation.v2ToolWindow
 ActivateEndpointsToolWindow
 ActivateFileTransferToolWindow
 ActivateFindToolWindow                             <M-3>
+Activategithub.copilotToolWindowToolWindow
+ActivateGitHubCopilotChatToolWindow
 ActivateGradleToolWindow
 ActivateHierarchyToolWindow
-ActivateInternalMethodTracingToolWindow
-ActivateJavaEnterpriseToolWindow
-ActivateLayoutValidationToolWindow
 ActivateLearnToolWindow
-ActivateNavBar
+ActivateMeetNewUIToolWindow
+ActivateMergeRequestsToolWindow
 ActivateNotificationsToolWindow
-ActivatePlantUMLToolWindow
 ActivateProblemsViewToolWindow                     <M-6>
 ActivateProfilerToolWindow
 ActivateProjectToolWindow                          <M-1>
@@ -49,31 +49,83 @@ ActivatePullRequestsToolWindow
 ActivateRunToolWindow                              <M-4>
 ActivateServicesToolWindow                         <M-8>
 ActivateSpaceCodeReviewsToolWindow
-ActivateSpringToolWindow
 ActivateStructureToolWindow                        <M-7>
 ActivateTerminalToolWindow                         <A-F12>
+ActivateTODOToolWindow
 ActivateToolWindowActions
 ActivateTypeScriptToolWindow
 ActivateVersionControlToolWindow                   <M-9>
-ActivateWebToolWindow
+ActivateWelcometoGitHubCopilotToolWindow
 ActiveToolwindowGroup
+ActivityView.CreatePatch
+ActivityView.Popup
+ActivityView.Revert
+ActivityView.Toolbar
 AddAnotherBookmark
-AddAntBuildFile
 AddAttributeAction
 AddBom
 AddBom.Group
+AddBreakpoint
+AddConditionalBreakpoint
+AddDataSourceFromServer
 AddFrameworkSupport
 AddGradleDslPluginAction
-AddNewFavoritesList
+AdditionalRunningOptionsGroup
+AdditionalRunningOptionsGroupMain
+AddLiquibaseChangeLog
+AddLiquibaseChangeSet
 AddNewPropertyFile
 AddSourcesContentToSourceMap
 AddSubtagAction
-AddToFavorites
-AddToFavoritesPopup                                <A-S-F>
 AddToISuite
 addToTempGroup
 AddToTestNGSuite
-AgpUpgrade
+AIAssistant.AIAssistantTurnOffAction
+AIAssistant.CodeGeneration.Actions.AcceptAllChanges
+AIAssistant.CodeGeneration.Actions.Drop
+AIAssistant.CodeGeneration.Actions.Regenerate
+AIAssistant.CodeGeneration.Actions.ShowIntentionActions <A-CR>
+AIAssistant.CodeGeneration.Actions.Specify         <M-\>
+AIAssistant.CodeGeneration.Actions.Stop
+AIAssistant.Editor.AcceptMultiLineCompletion       <A-S-CR>
+AIAssistant.Editor.AcceptOneLineCompletion         <M-A-Right> <M-C-Right>
+AIAssistant.Editor.CompleteCodeWithAI              <A-\>
+AIAssistant.Editor.GenerateCodeInplace             <M-\>
+AIAssistant.GenerateFileCommitSummary
+AIAssistant.LLMSettings
+AIAssistant.LogOutFromAiPlatform
+AIAssistant.ManageSubscription
+AIAssistant.PluginsSettings
+AIAssistant.PromptLibrary.SavePrompt
+AIAssistant.StatusBar.Toolbar
+AIAssistant.ToolsDropdown
+AIAssistant.ToolWindow.AllChatsAction
+AIAssistant.ToolWindow.Chat.Delete
+AIAssistant.ToolWindow.Chat.DeleteAll
+AIAssistant.ToolWindow.Chat.Dump
+AIAssistant.ToolWindow.Chat.Input.Left
+AIAssistant.ToolWindow.Chat.Input.PromptList
+AIAssistant.ToolWindow.Chat.Message.User.ContextActions
+AIAssistant.ToolWindow.Chat.Message.User.Message.Edit
+AIAssistant.ToolWindow.Chat.Rename
+AIAssistant.ToolWindow.Chat.SecondaryGearActions
+AIAssistant.ToolWindow.Chat.TitleActions
+AIAssistant.ToolWindow.List.ContextActions
+AIAssistant.ToolWindow.Message.Dislike
+AIAssistant.ToolWindow.Message.Like
+AIAssistant.ToolWindow.Message.Toolbar.Assistant
+AIAssistant.ToolWindow.Message.Toolbar.User
+AIAssistant.ToolWindow.NewChatAction
+AIAssistant.ToolWindow.RemoveDialog
+AIAssistant.Toolwindow.Scale
+AIAssistant.ToolWindow.ShowOrFocus
+AIAssistant.ToolWindow.Snippet.CopyToClipboard
+AIAssistant.ToolWindow.Snippet.CreateFileFromSnippet
+AIAssistant.ToolWindow.Snippet.InsertAtCaret
+AIAssistant.ToolWindow.Snippet.ShowDiff
+AIAssistant.ToolWindow.Snippet.Toolbar
+AIIntentionsActionGroup
+AllRunConfigurationsToggle
 AnalyzeActions
 AnalyzeActionsPopup
 AnalyzeJavaMenu
@@ -81,90 +133,12 @@ AnalyzeMenu
 AnalyzePlatformMenu
 AnalyzePluginStartupPerformance
 AnalyzeStacktraceToolbar
-Android Profiler
-Android.AdbDevicePairing
-Android.AnalyzeApk
-Android.BuildApk
-Android.BuildApkOrBundle
-Android.BuildBundle
-Android.ConvertToNinePatch
-Android.CreateResourceDirectory
-Android.CreateResourcesActionGroup
-Android.CreateSampleDataDirectory
-android.deploy.ApplyChanges
-android.deploy.CodeSwap                            <M-A-F10>
-android.deploy.RunWithoutBuild
-Android.DeployActions
-Android.Designer.AddAction                         <A>
-Android.Designer.AddDeepLink                       <D>
-Android.Designer.AssignStartDestination            <H>
-Android.Designer.AutoArrange                       <M-L>
-Android.Designer.CommonActions
-Android.Designer.ComposeIssueNotificationAction    <E>
-Android.Designer.ForceRefreshPreview               <R>
-Android.Designer.IssueNotificationAction           <E>
-Android.Designer.LayoutEditorActions
-Android.Designer.NavEditorActions
-Android.Designer.NextDevice                        <D>
-Android.Designer.PreviousDevice
-Android.Designer.SwitchDesignMode                  <B>
-Android.Designer.SwitchLayoutQualifier
-Android.Designer.ToolsActions
-Android.DeviceExplorer.ActionsToolbar
-android.emulator.back.button
-android.emulator.display.mode
-android.emulator.display.mode.desktop
-android.emulator.display.mode.foldable
-android.emulator.display.mode.phone
-android.emulator.display.mode.tablet
-android.emulator.extended.controls
-android.emulator.folding.controls
-android.emulator.home.button
-android.emulator.overview.button
-android.emulator.power.button
-android.emulator.rotate.left
-android.emulator.rotate.right
-android.emulator.screenshot
-android.emulator.snapshots
-android.emulator.volume.down.button
-android.emulator.volume.up.button
-Android.ExportProjectZip
-Android.GenerateSignedApk
-Android.InstantRunActions
-Android.MainToolBarActionGroup
-Android.MainToolBarSdkGroup
-Android.RunAndroidAvdManager
-Android.RunAndroidSdkManager
-Android.RunLayoutInspector
-Android.RunLegacyLayoutInspector
-Android.SyncProject
-Android.SyncProject.ActionGroup
-android.testRetention.load
-Android.UploadDatabase
-Android.WearDevicePairing
-AndroidAddRTLSupport
-AndroidConnectDebuggerAction
-AndroidEnableInstantAppsSupport
-AndroidExtractAsIncludeAction
-AndroidExtractStyleAction
-AndroidFindStyleApplicationsAction
-AndroidInlineIncludeAction
-AndroidInlineStyleReferenceAction
-AndroidMigrateToAndroidxAction
-AndroidMigrateToAppCompatAction
-AndroidMigrateToNonTransitiveRClassesAction
-AndroidMigrateToResourceNamespacesAction
-AndroidModularizeAction
-AndroidToolsGroup
-AndroidToolsGroupExtension
-AndroidUnusedResourceAction
 Angular2ExtractComponentAction
 angularCliAdd
 angularCliGenerate
 Annotate
 AnnotateStackTraceAction.show.files.modification.info
 AnonymousToInner
-AntBuildGroup
 AppServers.ChooseArtifacts
 AppServers.DeployAll
 Arrangement.Alias.Rule.Add                         <M-N> <C-CR>
@@ -188,14 +162,23 @@ Arrangement.Rule.Remove                            <Del> <BS> <M-BS>
 Arrangement.Rule.Section.Add
 ArrangementRulesGroup
 AssociateWithFileType
+AsyncDiagnosticGroup
+AsyncGroup
+AttachProfilerToLocalProcess
 AttachProject
 AutoIndentLines                                    <A-C-I>
 AutoShowProcessWindow
-AvailableDevices
+AxonReferenceGuideAction
 Back                                               <M-[> <M-A-Left> button=4 clickCount=1 modifiers=0
 BackgroundTasks
 BasicEditorPopupMenu
+BeansActions.ContextMenu
+BeansActions.FilterToolbar
+BeansActions.OptionsMenu
+BeansActions.Title
 BlankDiffViewerEditorPopupMenu
+BookmarkOpenTabs
+BookmarkOpenTabsGroup
 Bookmarks
 Bookmarks.Goto
 Bookmarks.Toggle
@@ -230,18 +213,21 @@ CacheRecovery
 CallHierarchy                                      <A-C-H>
 CallHierarchy.BaseOnThisMethod                     <A-C-H>
 CallHierarchyPopupMenu
+CallInlineCompletionAction
 CallLabelAction
 CallSaul
-CaptureCPUUsageData_on_host
-CaptureMemorySnapShot_on_host
+CaptureCPUUsageData
+CaptureMemorySnapShot
 ChangeAttributeValueAction
 ChangeCodeStyleScheme
 ChangeColorScheme
 ChangeFileEncodingAction
+ChangeIdeScale
 ChangeInspectionProfile
 ChangeKeymap
 ChangeLaf
 ChangeLineSeparators
+ChangeProjectColorActionGroup
 ChangesBrowser.FiltererGroup
 ChangeScheme
 ChangeSignature                                    <M-F6>
@@ -255,7 +241,6 @@ ChangesView.CommitToolbar
 ChangesView.CreatePatch
 ChangesView.CreatePatchFromChanges
 ChangesView.CreatePatchToClipboard
-ChangesView.Diff                                   <M-D>
 ChangesView.Edit
 ChangesView.GroupBy
 ChangesView.GroupBy.Directory                      <C-P>
@@ -273,29 +258,51 @@ ChangesView.SaveToShelve
 ChangesView.SetDefault                             <C- >
 ChangesView.Shelve
 ChangesView.ShelveSilently                         <M-S-H>
+ChangesView.ShowCommitOptions
 ChangesView.SingleClickPreview
+ChangesView.ToggleCommitUi                         <M-K>
 ChangesView.UnshelveSilently                       <M-A-U>
 ChangesView.ViewOptions
 ChangesViewPopupMenu
 ChangesViewToolbar
 ChangeTemplateDataLanguage
+ChangeToolWindowLayout
 ChangeTypeSignature                                <M-S-F6>
 ChangeView
 chart-demo
+Charts.ExportChartToPng
+Charts.ShowChartSettings
+Charts.ShowSeriesSettings
+Charts.Toolbar.Actions
 CheckForUpdate
 CheckIgnoredAndNotExcludedDirectories
 CheckinFiles
 CheckinProject                                     <M-K>
 CheckStatusForFiles
+CheckStyleClearCheckCacheAction
+CheckStyleCloseAction
+CheckStyleCollapseAllAction
+CheckStyleCurrentFileAction
+CheckStyleDefaultChangeListAction
+CheckStyleDisplayErrorsAction
+CheckStyleDisplayInfoAction
+CheckStyleDisplayWarningsAction
+CheckStyleExpandAllAction
+CheckStyleModifiedFilesAction
+CheckStyleModuleFilesAction
+CheckStylePluginActions
+CheckStylePluginTreeActions
+CheckStyleProjectFilesAction
+CheckStyleScrollToSourceAction
+CheckStyleStopCheck
 CheckSuggestedPlugins
+CheckVfsSanity
 ChooseDebugConfiguration                           <A-C-D>
 ChooseRunConfiguration                             <A-C-R>
 ChooseRuntime
 ClassNameCompletion                                <A-C- >
-CleanGradleProject
 ClearAllNotifications
 ClickLink                                          <M-B> button=1 clickCount=1 modifiers=256 Force touch button=2 clickCount=1 modifiers=0
-ClientCodeWithMeSubMenuGroup
 CloseActiveTab                                     <C-S-F4>
 CloseAllEditors
 CloseAllEditorsButActive
@@ -304,6 +311,7 @@ CloseAllProjects
 CloseAllReadonly
 CloseAllToTheLeft
 CloseAllToTheRight
+CloseAllUnmodifiedEditors
 CloseAllUnpinnedEditors
 CloseContent                                       <M-W>
 CloseEditor
@@ -312,18 +320,21 @@ CloseFirstNotification
 CloseGotItTooltip                                  <Esc>
 CloseOtherProjects
 CloseProject
+Code.Review.Editor.Show.Diff
 CodeCleanup
 CodeCompletion                                     <C- >
 CodeCompletionGroup
 CodeEditorBaseGroup
 CodeEditorViewGroup
+CodeFloatingToolbar.GotoNextMenu                   <Tab>
+CodeFloatingToolbar.GotoPrevMenu                   <S-Tab>
 CodeFormatGroup
 CodeInsightEditorActions
 CodeInspection.OnEditor                            <A-S-I>
 CodeMenu
 CodeVision.ShowMore
-CodeWithMeClientCollectZippedLogs
-CodeWithMeClientReportIssue
+CodeWithMeBackendCollectZippedLogs
+CodeWithMeBackendReportIssue
 CodeWithMeGroup
 CodeWithMeHeaderMenuAdditionalGroup
 CodeWithMeHeaderMenuGroup
@@ -332,6 +343,7 @@ CodeWithMeMainMenuGroup
 CodeWithMeNavbarGroup
 CodeWithMeTabActionGroup
 CodeWithMeToolbarGroup
+CodeWithMeToolbarGroupNewUi
 CodeWithMeUsersAction
 CodeWithMeUsersGroup
 CollapseAll                                        <M-m> <M-->
@@ -345,25 +357,46 @@ CollapseSelection                                  <M-.>
 CollapseTreeNode                                   <m>
 CollapsiblePanel-toggle                            < >
 CollectZippedLogs
+ColoredHeaderAction
 com.intellij.analysis.pwa.actions.PwaRestartAction
+com.intellij.analysis.pwa.actions.PwaToggleAction
+com.intellij.clouds.docker.gateway.actions.NewDevcontainerAction
+com.intellij.database.actions.ToDatabaseScriptTranslationCopyAction
+com.intellij.database.actions.ToDatabaseScriptTranslationPreviewAction
+com.intellij.flyway.ddlPreviewDialogActionGroup
+com.intellij.flyway.ddlPreviewDialogActionGroup_popup
+com.intellij.flywayPreviewDialogActionGroup_popup
+com.intellij.github.actions.ide.new.file
 com.intellij.httpClient.actions.ConvertCurlToHttpRequestAction
 com.intellij.httpClient.microservices.actions.HttpGenerateRequestFromEndpointsAction
+com.intellij.httpClient.postman.converter.action.ConvertPostmanCollectionToHttpFileFromProjectViewAction
+com.intellij.httpClient.postman.converter.action.ConvertPostmanEnvironmentToHttpFileFromProjectViewAction
+com.intellij.httpClient.postman.converter.action.ConvertPostmanToHttpFileAction
+com.intellij.liquibase.common.previewDialogActionGroup_popup
+com.intellij.openapi.projectRoots.impl.ParseSdkmanrcAction
 com.intellij.space.actions.SpaceLoginAction
 com.intellij.space.actions.SpaceLogoutAction
+com.intellij.space.vcs.actions.CreateMergeRequestFromChangesAction
 com.intellij.space.vcs.actions.SpaceMainToolBarAction
 com.intellij.space.vcs.clone.SpaceCloneAction
+com.intellij.space.vcs.OpenDocuments
+com.intellij.space.vcs.OpenIssues
+com.intellij.space.vcs.OpenPackages
 com.intellij.space.vcs.review.create.SpaceCreateCommitSetReviewAction
 com.intellij.space.vcs.review.create.SpaceCreateMergeRequestAction
-com.intellij.space.vcs.review.details.SpaceReviewCheckoutBranchAction
-com.intellij.space.vcs.review.details.SpaceReviewUpdateBranchAction
 com.intellij.space.vcs.review.list.popup
-com.intellij.space.vcs.review.list.SpaceRefreshReviewsListAction
+com.intellij.space.vcs.review.list.SpaceRefreshReviewsListAction <M-R>
 com.intellij.space.vcs.review.list.SpaceReviewAuthorActionGroup
+com.intellij.space.vcs.review.list.SpaceReviewOpenInBrowserAction
 com.intellij.space.vcs.share.SpaceShareProjectAction
 com.intellij.space.vcs.SpaceCopyLinkActionGroup
+com.intellij.space.vcs.SpaceVcsOpenInBrowserActionGroup
 com.intellij.space.vcs.SpaceVcsRevealInActionGroup
-com.jetbrains.packagesearch.intellij.plugin.actions.AddDependencyAction
+com.intellij.vcs.github.ultimate.ide.actions.CreateActionFileAction
+com.intellij.vcs.github.ultimate.ide.actions.CreateWorkflowFileAction
+com.jetbrains.gateway.RemoteDevelopmentActions
 com.jetbrains.plugins.remotesdk.console.RunSshConsoleAction
+com.jetbrains.plugins.remotesdk.console.RunSshConsoleInFileAction
 CombinePropertiesFilesAction
 CommanderPopupMenu
 CommentByBlockComment                              <M-A-/> <M-A-o> <C-S-/> <C-S-o> <M-S-/> <M-S-o> <M-S-o>
@@ -376,8 +409,11 @@ CommittedChanges.Refresh
 CommittedChanges.Revert
 CommittedChangesToolbar
 CommitView.GearActions
+CommitView.ShowOnDoubleClick
+CommitView.ShowOnDoubleClick.EditorPreview
+CommitView.ShowOnDoubleClick.Source
 CommitView.SwitchToCommitDialog
-CompactListItemsAction
+CompactBeansListItemsAction
 compare.contents
 Compare.LastVersion
 Compare.SameVersion
@@ -385,7 +421,6 @@ Compare.Selected
 Compare.Specified
 CompareActions
 CompareClipboardWithSelection
-CompareDirs                                        <M-D>
 CompareFileWithEditor
 CompareTwoFiles                                    <M-D>
 Compile                                            <M-S-F9>
@@ -393,13 +428,19 @@ CompileDirty                                       <M-F9>
 CompileFile                                        <M-S-F9>
 CompileProject
 CompilerErrorViewPopupMenu
+compositeResumeGroup
 ComputeDiffWithPreviousRevisionAction
 ComputeSwaggerDiffBetweenPhysicalFiles
+ConfigurationXDebuggerResumeAction
 ConfigureEditorTabs
+ConfigureKotlinInProject
 ConfigureSoftWraps
+ConfigureSpecificationSources
+ConnectToRemoteFromHost
 Console.AggregateView.PopupGroup
 Console.DbmsOutput                                 <M-F8>
 Console.Dialect.SpecificGroup
+Console.EditorTableResult.Group
 Console.Execute                                    <CR>
 Console.Execute.Multiline                          <M-CR>
 Console.File.Resolve.Mode
@@ -407,10 +448,16 @@ Console.History.Browse                             <M-A-E>
 Console.History.Next
 Console.History.Previous
 Console.HistoryActions
+Console.InEditorTableResult.Horizontal.Group
+Console.InEditorTableResult.Horizontal.PreviewAndSubmit.Group
+Console.InEditorTableResult.Vertical.Group
 Console.Jdbc.BrowseHistory                         <M-A-E>
 Console.Jdbc.Cancel                                <M-F2>
+Console.Jdbc.ChooseDataSource
 Console.Jdbc.ChooseSchema
+Console.Jdbc.ChooseSession
 Console.Jdbc.Common
+Console.Jdbc.Debug
 Console.Jdbc.Execute                               <M-CR>
 Console.Jdbc.Execute.2
 Console.Jdbc.Execute.3
@@ -422,18 +469,175 @@ Console.Jdbc.ExplainPlan.Raw
 Console.Jdbc.Left
 Console.Jdbc.Right
 Console.Jdbc.RunContextGroup
+Console.Jdbc.ToggleParameters
 Console.JdbcActions
+Console.Jpa.Close                                  <C-S-F4>
+Console.Jpa.Execute                                <M-CR>
+Console.Jpa.GenerateDDL                            <M-A-S-CR>
+Console.Jpa.GenerateSql                            <M-S-CR>
+Console.Jpa.Terminate                              <M-F2>
 Console.JpaActions
 Console.Open                                       <M-S-F10>
 Console.SplitLine                                  <M-CR>
+Console.TableResult.AddColumn                      <M-S-8>
+Console.TableResult.AddRow                         <M-N> <C-CR>
+Console.TableResult.AggregateView
+Console.TableResult.AutoRefresh
+Console.TableResult.BuiltInExtractor.Group
 Console.TableResult.CellEditor.Popup
+Console.TableResult.ChangeCellEditorFileEncoding
+Console.TableResult.ChangeCellEditorLanguage
+Console.TableResult.ChangeColumnLanguage
+Console.TableResult.ChangeIsolation
+Console.TableResult.ChangePageSize
+Console.TableResult.ChangeTableSample
+Console.TableResult.ChooseAggregators.ScriptedGroup
+Console.TableResult.ChooseExtractor
+Console.TableResult.ChooseExtractor.Group
+Console.TableResult.ClearCell
+Console.TableResult.CloneColumn                    <M-A-S-D>
+Console.TableResult.CloneRow                       <M-D>
+Console.TableResult.CloseChart
+Console.TableResult.ColumnActions
+Console.TableResult.ColumnDisplayTypeChange
+Console.TableResult.ColumnHeaderPopup
+Console.TableResult.ColumnLocalFilter
+Console.TableResult.ColumnLocalFilterToggle
+Console.TableResult.ColumnLocalFilterWithCell
+Console.TableResult.ColumnsList                    <M-F12>
+Console.TableResult.ColumnSortAddAsc
+Console.TableResult.ColumnSortAddDesc
+Console.TableResult.ColumnSortAsc                  <A-S-Up>
+Console.TableResult.ColumnSortDesc                 <A-S-Down>
+Console.TableResult.ColumnSortingActions
+Console.TableResult.ColumnSortReset                <M-A-S-BS>
+Console.TableResult.ColumnVisibility               < >
+Console.TableResult.CompareCells                   <M-S-D>
+Console.TableResult.CompareWith
+Console.TableResult.Copy                           <M-C>
+Console.TableResult.Copy.Csv.Settings
+Console.TableResult.Copy.Csv.Settings.ForExport
+Console.TableResult.Copy.Csv.Settings.ForImport
+Console.TableResult.CopyAggregatorResult           <M-S-C>
+Console.TableResult.CopyColumnName
+Console.TableResult.CopyQueryToConsole
+Console.TableResult.CountRows
+Console.TableResult.Csv.PreviewColumnHeaderPopup
+Console.TableResult.Csv.PreviewPopupGroup
+Console.TableResult.Csv.SetFirstRowIsHeader
+Console.TableResult.CsvExtractors.Group
+Console.TableResult.Data
+Console.TableResult.Database.GoTo
+Console.TableResult.DeleteColumns                  <A-S-Del>
+Console.TableResult.DeleteRows                     <M-BS>
+Console.TableResult.DisableAllAggregators
+Console.TableResult.EditFilterCriteria             <M-A-S-F>
+Console.TableResult.EditMaximized.Aggregates.Group
+Console.TableResult.EditMaximized.ChangeType
+Console.TableResult.EditMaximized.Chart.Group
+Console.TableResult.EditMaximized.MoveToBottom
+Console.TableResult.EditMaximized.MoveToRight
+Console.TableResult.EditMaximized.Record.Group
+Console.TableResult.EditMaximized.Record.ToggleLayout
+Console.TableResult.EditMaximized.ToggleFormattedMode
+Console.TableResult.EditMaximized.ToggleSoftWrap
+Console.TableResult.EditMaximized.Value.Group
+Console.TableResult.EditOrdering
+Console.TableResult.EditValue                      <CR> <A-CR> <F2>
+Console.TableResult.EditValueMaximized             <S-CR> <A-S-CR>
+Console.TableResult.EnableAllAggregators
+Console.TableResult.ExportToClipboard
+Console.TableResult.Filter.Custom
+Console.TableResult.FindInGrid                     <M-F>
+Console.TableResult.FirstPage
+Console.TableResult.GoTo
+Console.TableResult.GoToAggregatorsScriptsDirectory
+Console.TableResult.GoToExtractorsScriptsDirectory
+Console.TableResult.GotoReferencedResult           button=1 clickCount=2 modifiers=0 <CR> <A-CR> <F2>
+Console.TableResult.GotoReferencingResult          <M-B> button=1 clickCount=1 modifiers=256 Force touch button=2 clickCount=1 modifiers=0
+Console.TableResult.Group
+Console.TableResult.Group.Common
+Console.TableResult.Group.Common.Last
+Console.TableResult.Group.Secondary
+Console.TableResult.Group.Secondary.Top
+Console.TableResult.Header.ChangeColumnLanguage
+Console.TableResult.HideColumn
+Console.TableResult.HideEditMaximized              <S-Esc>
+Console.TableResult.HideOtherColumns
+Console.TableResult.ImportTable
+Console.TableResult.Inlay.Chart
+Console.TableResult.InsertRandomUUID
+Console.TableResult.LastPage
+Console.TableResult.LoadFile
+Console.TableResult.MaximizeEditingCell            <M-A-S-M>
+Console.TableResult.Navigate.Group
+Console.TableResult.NavigateAction                 <M-Down> <F4>
+Console.TableResult.NavigateExportedAction         <A-F7>
+Console.TableResult.NavigateForeignAction          <M-B> button=1 clickCount=1 modifiers=256 Force touch button=2 clickCount=1 modifiers=0
+Console.TableResult.NavigationAndEditing.ChangeSampleSize.Group
+Console.TableResult.NavigationAndEditing.Group
+Console.TableResult.NavigationAndEditing.JdbcCancel.Group
+Console.TableResult.NavigationAndEditing.Last.Group
+Console.TableResult.NextPage                       <M-A-Down>
+Console.TableResult.Options
+Console.TableResult.Options.Bottom
+Console.TableResult.Pagination.Group
+Console.TableResult.PasteFormat
 Console.TableResult.PopupGroup
+Console.TableResult.PopupGroup.CellActions
+Console.TableResult.PopupGroup.Database
+Console.TableResult.PopupGroup.Database.QuickDoc
+Console.TableResult.PopupGroup.DatabaseCellActions
+Console.TableResult.PopupGroup.OpenDataEditor
+Console.TableResult.PopupGroup.OtherDatabaseActions
+Console.TableResult.PopupGroup.Whatever
+Console.TableResult.PreviewDml
+Console.TableResult.PreviousPage                   <M-A-Up>
+Console.TableResult.RecordView                     <M-S-CR>
+Console.TableResult.Reload                         <M-R>
+Console.TableResult.RenameColumn
+Console.TableResult.RenameTab
+Console.TableResult.ResetView
+Console.TableResult.RevertSelected                 <M-A-Z>
+Console.TableResult.SaveLobAs
+Console.TableResult.ScriptedExtractors.Group
+Console.TableResult.SelectRow                      <S- >
+Console.TableResult.SetDefault                     <M-A-D>
+Console.TableResult.SetNull                        <M-A-N>
+Console.TableResult.ShowAllColumns
+Console.TableResult.ShowChart
+Console.TableResult.ShowDumpDialogAction
+Console.TableResult.ShowDumpDialogGrid
+Console.TableResult.ShowPaginationAction
+Console.TableResult.ShowQuery
+Console.TableResult.SkipComputedColumns
+Console.TableResult.SkipGeneratedColumns
+Console.TableResult.Submit                         <M-CR>
+Console.TableResult.SubmitAndCommit                <M-A-S-CR>
+Console.TableResult.SwitchTo.ChartView
+Console.TableResult.SwitchTo.TableView
+Console.TableResult.ToggleFilterComponent
+Console.TableResult.ToggleFilters
+Console.TableResult.ToggleRecordView
+Console.TableResult.Transpose
+Console.TableResult.ViewAs
+Console.TableResult.ViewAsExtractor
+Console.TableResult.ViewAsTable
+Console.TableResult.ViewAsTreeTable
+Console.TabPopupGroup
+Console.TabPopupGroup.Embedded
+Console.Toggle.Notebook.Mode
+Console.Toggle.Shorten.Tab.Titles
 Console.Transaction
 Console.Transaction.Commit                         <M-A-S-CR>
+Console.Transaction.RevertAndRollback
 Console.Transaction.Rollback
+Console.Transaction.TxSettings
 ConsoleEditorPopupMenu
 ConsoleView.ClearAll
+ConsoleView.FoldLinesLikeThis
 ConsoleView.PopupMenu
+ConsoleView.ShowAsJsonAction
 context.clear                                      <A-S-X>
 context.load
 context.save
@@ -441,7 +645,6 @@ ContextDebug
 ContextHelp                                        <M-S-F1>
 ContextRun
 ConvertContentsToAttributeAction
-ConvertFromWebp
 ConvertGroovyToJava
 ConvertIndentsGroup
 ConvertIndentsToSpaces
@@ -454,8 +657,37 @@ ConvertToCompileStatic
 ConvertToInstanceMethod
 ConvertToMacLineSeparators
 ConvertToUnixLineSeparators
-ConvertToWebp
 ConvertToWindowsLineSeparators
+copilot.applyInlays                                <Tab>
+copilot.applyInlaysNextLine                        <M-C-Right>
+copilot.applyInlaysNextWord                        <M-Right>
+copilot.chat.show                                  <C-S-C>
+copilot.cycleNextInlays                            <A-]> <C-.>
+copilot.cyclePrevInlays                            <A-[> <C-,>
+copilot.disableCopilot                             <M-A-S-O>
+copilot.disableCopilotFile
+copilot.disposeInlays
+copilot.documentation
+copilot.enableCopilot                              <M-A-S-O>
+copilot.feedback
+copilot.inlayContextMenu
+copilot.keymap
+copilot.logCertificates
+copilot.logDiagnostics
+copilot.loginGitHub
+copilot.logoutGitHub
+copilot.newChatSession
+copilot.openCopilot
+copilot.openStatus
+copilot.requestCompletions                         <A-\>
+copilot.settings
+copilot.status
+copilot.statusBarErrorPopup
+copilot.statusBarPopup
+copilot.statusBarRestartPopup
+copilot.toolsActionGroupLoggedIn
+copilot.toolsActionGroupLoggedOut
+copilot.welcome
 Copy.Paste.Special
 CopyAbsolutePath                                   <M-S-C>
 CopyAsPlainText
@@ -465,6 +697,7 @@ CopyElement                                        <F5>
 CopyExternalReferenceGroup
 CopyFileName
 CopyFileReference
+CopyJoinLinkAction
 CopyKotlinProjectInformation
 CopyPathFromRepositoryRootProvider
 CopyPaths                                          <M-S-C>
@@ -476,32 +709,64 @@ CopySourceRootPath
 CopyTBXReference
 CopyUrl
 Coverage
+CoverageMenu
+CoveragePlatformMenu
+Create.Dev.Container.CloneSources
+Create.Dev.Container.MountSources
 CreateCDIBeansXmlFile
 CreateDesktopEntry
-CreateFilterAction
+CreateDiffFlyway
+CreateDiffLiquibaseChangeLog
+CreateEditorConfigFile
+CreateFlywayJavaCallback
+CreateFlywayJavaMigration
+CreateFlywaySnapshot
+CreateFlywaySqlCallback
+CreateFlywayVersioned
+CreateGrpcRequestAction
+CreateInitFlyway
+CreateInitLiquibaseChangeLog
 CreateJavaeeWebPageAction
 CreateLauncherScript
 CreateLibraryFromFile
-CreateListenerAction
+CreateLiquibaseChangelogFromTemplate
+CreateLiquibaseDiff
+CreateLiquibaseInit
+CreateLiquibaseSnapshot
 CreateNewRunConfiguration
+CreateOpenapiSpecification
 CreateResourceBundle
 CreateRunConfiguration
-CreateServletAction
 CreateTaglibFileAction
+CreateVueSingleFileComp
 CurrentLeadUnfollowAction                          <A-C-S-Y>
+CurrentSessionXDebuggerResumeAction
+CustomizeModeWidget
 CustomizeUI
+CustomLayoutsGroup
 CutCopyPasteGroup
+CWMCallSplitButtonAction
+CWMCallSplitButtonActionGroup
+CWMHostOpenSettingsAction
+CWMHostShowPopupAction                             <C-S-Y>
+CWMManageLicense
 CWMOpenSettingsAction
 CWMShowPopupActionGroup
 CWMTelephonyGroup
-CWMThinClientShowPopupAction                       <C-S-Y>
+CWMToolbarCallActions
+CypressOpen                                        <M-C-]>
+Database.EditorTabPopupMenu
 Database.KeymapGroup
 Database.KeymapGroup.Console.Toolbar
 Database.KeymapGroup.DataEditor
+Database.KeymapGroup.EditMaximized
+Database.KeymapGroup.EditMaximized.Aggregates
+Database.KeymapGroup.EditMaximized.Value
 Database.KeymapGroup.Execution
 Database.KeymapGroup.General
 Database.KeymapGroup.Hidden
 Database.KeymapGroup.Session
+Database.KeymapGroup.TableResult
 DatabaseView.AddActionGroup
 DatabaseView.AddActionGroupPopup
 DatabaseView.AddDataSourceFromPath
@@ -510,25 +775,27 @@ DatabaseView.AddDataSourceFromUrl
 DatabaseView.AddDataSourceGroup
 DatabaseView.AddDataSourceHere
 DatabaseView.AddDriver
-DatabaseView.AddDriverAndDataSource
 DatabaseView.AddSchemasAction
 DatabaseView.AssignColor
 DatabaseView.BatchModifyIndices
+DatabaseView.ClearSrcStorage
 DatabaseView.Clipboard
 DatabaseView.Context.Templates
 DatabaseView.CopyAction                            <M-D>
 DatabaseView.CopyDdlAction                         <M-A-S-G> <M-S-C>
 DatabaseView.CopyDdlFromDbAction
+DatabaseView.CopyTable                             <F5>
 DatabaseView.CreateDataSourceFromSettings
 DatabaseView.CreateDdlMapping
-DatabaseView.DataSourceCopyAction                  <M-C> <M-Ins>
+DatabaseView.DataSourceCopyAction                  <M-C>
 DatabaseView.DataSourceCutAction                   <M-X> <S-Del>
-DatabaseView.DataSourcePasteAction                 <M-V> <S-Ins>
+DatabaseView.DataSourcePasteAction                 <M-V>
 DatabaseView.Ddl.AddColumn
 DatabaseView.Ddl.AddForeignKey
 DatabaseView.Ddl.AddIndex
 DatabaseView.Ddl.AddObject
 DatabaseView.Ddl.AddPrimaryKey
+DatabaseView.Ddl.AddTable
 DatabaseView.Ddl.AlterObject                       <M-F6>
 DatabaseView.Ddl.BatchAddIndices
 DatabaseView.Ddl.CommentOnObject
@@ -537,6 +804,7 @@ DatabaseView.Ddl.DropPrimaryKey
 DatabaseView.Ddl.ModifyGrants
 DatabaseView.DdlMapping.Actions
 DatabaseView.DeactivateAction                      <M-F2>
+DatabaseView.DebugRoutine
 DatabaseView.Diagnostics
 DatabaseView.Diagnostics.DiagnosticRefresh
 DatabaseView.Diagnostics.DumpModel
@@ -545,75 +813,119 @@ DatabaseView.Diagnostics.PrepareIntrospectionDiagnostic
 DatabaseView.Diagrams
 DatabaseView.DropAction                            <Del>
 DatabaseView.Dump.Native
+DatabaseView.DumpToConfiguredSqlDataSource
 DatabaseView.DumpToSqlDataSource
+DatabaseView.EditExternalDataAction
 DatabaseView.ExecuteRoutine
+DatabaseView.Filter
 DatabaseView.FilterAction
 DatabaseView.FindUsagesActionGroup
 DatabaseView.Fix
-DatabaseView.ForceRefresh                          <M-S-F5>
-DatabaseView.ForgetSchemaAction
+DatabaseView.ForceRefresh                          <M-A-S-R>
+DatabaseView.ForgetModelAction
+DatabaseView.FullTextSearch                        <M-A-S-F>
 DatabaseView.GoToScriptsDirectory
+DatabaseView.HideSchemasAction
 DatabaseView.Import
 DatabaseView.ImportDataSources
 DatabaseView.ImportExport
 DatabaseView.ImportFromSql
+DatabaseView.ImportNew
 DatabaseView.LayoutSqlDataSource
 DatabaseView.LinkedDataSource.Actions
 DatabaseView.LinkedDataSource.ChooseDataSource
 DatabaseView.LinkedDataSource.ClearMapping
 DatabaseView.LinkedDataSource.CreateDataSource
 DatabaseView.LinkedDataSource.Navigate
+DatabaseView.MoreOptions
 DatabaseView.MoveToGroup                           <F6>
 DatabaseView.Navigation.Actions
 DatabaseView.NewGroup
-DatabaseView.PropertiesAction                      <S-CR>
-DatabaseView.Refresh                               <M-F5>
-DatabaseView.RefreshFragment
+DatabaseView.OpenDdlInConsole                      <M-A-S-B>
+DatabaseView.OpenFamilyAction                      <M-Down> <F4>
+DatabaseView.PropertiesAction                      <M-I>
+DatabaseView.Refresh                               <M-R>
 DatabaseView.Restore.Native
 DatabaseView.RunExtensionScriptGroup
 DatabaseView.Scripted.Extensions
+DatabaseView.SetAutoIntrospectionLevelAction
 DatabaseView.SetInheritedIntrospectionLevelAction
 DatabaseView.SetIntrospectionLevel1Action
 DatabaseView.SetIntrospectionLevel2Action
 DatabaseView.SetIntrospectionLevel3Action
 DatabaseView.SetIntrospectionLevelActions
+DatabaseView.ShowContentDiff
+DatabaseView.ShowDiff                              <M-D>
+DatabaseView.ShowDiff.Configured
 DatabaseView.Sql.Scripts
 DatabaseView.SqlGenerator                          <M-A-G>
-DatabaseView.Tools
+DatabaseView.Tools                                 <A-CR>
 DatabaseView.Tools.DisableConstraintsAction
 DatabaseView.Tools.EnableConstraintsAction
 DatabaseView.Tools.RecompileAction
 DatabaseView.Tools.RefreshMatViewAction
 DatabaseView.Tools.RevertChanges                   <M-A-Z>
+DatabaseView.Tools.ShowChanges
 DatabaseView.Tools.SubmitChanges                   <M-K>
+DatabaseView.Tools.TruncateTableAction
+DatabaseView.VcsWrapperGroup
+DatabaseView.ViewOptions
+DatabaseViewOptions
 DatabaseViewPopupMenu
 DatabaseViewToolbar
+DataViews.Settings
+DataViews.Settings.Appearance
+DbDiagrams.SourceActionsGroup.GoTo
+DbPlanFlameGraphsGroup
+DbVersioningGenerateGroup
 DDL.Editor.Regenerate
 DDL.Editor.Specific.StorageFile
 Debug                                              <C-D>
+Debug.PsiViewer
+Debug.PsiViewer.Toggle.UI
+DebugBuildProcess
 DebugClass                                         <C-S-D>
 Debugger.AddInlineWatch
 Debugger.AddSteppingFilter
 Debugger.AddToWatch
+Debugger.AdjustArrayRange
 Debugger.AsyncStacks
+Debugger.AutoRenderer
 Debugger.CallTracer
 Debugger.CopyStack
+Debugger.CreateRenderer
+Debugger.CustomizeContextView
 Debugger.CustomizeThreadsView
+Debugger.EditArrayFilter                           <F2>
+Debugger.EditCustomField                           <F2>
+Debugger.EditFrameSource                           <M-Down> <F4>
 Debugger.EvaluateInConsole
+Debugger.FilterArray
 Debugger.FocusOnBreakpoint
 Debugger.FocusOnFinish
 Debugger.ForceEarlyReturn
+Debugger.FreezeThread
+Debugger.InterruptThread
+Debugger.LibraryFramesToggle
 Debugger.MarkObject                                <F3>
 Debugger.MuteRenderers
 Debugger.NewCustomField
 Debugger.PopFrame
+Debugger.ReloadFile
 Debugger.RemoveAllBreakpoints
 Debugger.RemoveAllBreakpointsInFile
+Debugger.RemoveArrayFilter                         <Del> <BS> <M-BS>
+Debugger.RemoveCustomField                         <Del> <BS> <M-BS>
+Debugger.Representation
 Debugger.RestoreBreakpoint
+Debugger.ResumeThread
+Debugger.ShowCollectionHistory
 Debugger.ShowLibraryFrames
 Debugger.ShowReferring
+Debugger.ShowRelatedStack
 Debugger.ShowTypes
 Debugger.StepOutOfBlock
+Debugger.SwitchToTheNextContext
 Debugger.ThreadsPanelPopup
 Debugger.ThrowException
 Debugger.Tree.EvaluateInConsole
@@ -623,7 +935,7 @@ DebuggingActionsGroup
 DebugMainMenu
 DebugReloadGroup
 DecompileKotlinToJava
-DecreaseColumnWidth                                <M-A-S-Left>
+DecreaseColumnWidth                                <A-C-Left>
 DecrementWindowHeight                              <A-C-Up>
 DecrementWindowWidth                               <A-C-Left>
 defaultLombokData
@@ -658,15 +970,10 @@ delombokValue
 delombokWither
 DeploymentGroup.Basic
 DeploymentVcsActions
+Dev.Container.Actions
+Dev.Container.ManageBackends
+Dev.Container.ShowRecent
 Dev.PsiViewerActions
-DeviceAndSnapshotComboBox                          <A-S-F11>
-DevKit.ApplyTheme
-DevKit.EditThemeEditorColorScheme
-DevKit.NewMessageBundle
-DevKit.NewTheme
-DevKit.RollbackTheme
-DevKit.ThemeEditorToolbar
-DevkitNewActions
 DiagnosticGroup
 Diagram.AnalyzeGraph.AutoClustering
 Diagram.AnalyzeGraph.DropCentralityValues
@@ -675,7 +982,9 @@ Diagram.AnalyzeGraph.DropFocus
 Diagram.AnalyzeGraph.FocusOnCycles
 Diagram.AnalyzeGraph.FocusOnNodeNeighbourhood
 Diagram.AnalyzeGraph.FocusOnPathsBetweenTwoNodes
+Diagram.AnalyzeGraph.FocusOnSelectedNodes
 Diagram.AnalyzeGraph.MeasureCentrality
+Diagram.AnalyzeGraph.ShowCharacteristics
 Diagram.AnalyzeGraphGroup
 Diagram.AppearanceGroup
 Diagram.CopyToClipboardGroup
@@ -684,6 +993,8 @@ Diagram.CopyToClipboardGroup.DotWithPositions
 Diagram.CopyToClipboardGroup.Mermaid
 Diagram.CopyToClipboardGroup.Plantuml
 Diagram.DefaultGraphToolbar
+Diagram.DeleteSelection                            <Del> <BS> <M-BS>
+Diagram.DeselectAll                                <M-A-A>
 Diagram.ExportAndCopyGroup
 Diagram.ExportGroup
 Diagram.ExportToFileGroup
@@ -695,7 +1006,17 @@ Diagram.ExportToFileGroup.Mxgraph
 Diagram.ExportToFileGroup.Plantuml
 Diagram.Layout.CustomLayouter
 Diagram.MergeEdgesGroup
+Diagram.OpenInOnlineEditorGroup
+Diagram.OpenInOnlineEditorGroup.Dot
+Diagram.OpenInOnlineEditorGroup.DotWithPositions
+Diagram.OpenInOnlineEditorGroup.Graphml
+Diagram.OpenInOnlineEditorGroup.Mermaid
+Diagram.OpenInOnlineEditorGroup.Mxgraph
+Diagram.OpenInOnlineEditorGroup.Plantuml
+Diagram.OpenSettings
 Diagram.RefreshDataModelManually
+Diagram.SearchItemOnWeb
+Diagram.SelectAll                                  <M-A>
 Diff.AppendLeftSide
 Diff.AppendRightSide
 Diff.ApplyLeftSide                                 <M-C-Right>
@@ -707,6 +1028,7 @@ Diff.Binary.Settings
 Diff.ComparePartial.Base.Left
 Diff.ComparePartial.Base.Right
 Diff.ComparePartial.Left.Right
+Diff.CompareWith.KeymapGroup
 Diff.CompareWithBase.Left
 Diff.CompareWithBase.Result
 Diff.CompareWithBase.Right
@@ -737,6 +1059,7 @@ DirDiffMenu.EnableEqual
 DirDiffMenu.EnableLeft
 DirDiffMenu.EnableNotEqual
 DirDiffMenu.EnableRight
+DirDiffMenu.Exclude
 DirDiffMenu.MirrorToLeft
 DirDiffMenu.MirrorToRight
 DirDiffMenu.SetCopyToLeft
@@ -748,15 +1071,23 @@ DirDiffMenu.SynchronizeDiff                        <CR>
 DirDiffMenu.SynchronizeDiff.All                    <M-CR>
 DirDiffMenu.WarnOnDeletion
 DirDiffOperationsMenu
+DisableDeclarativeInlayAction
 DisableInspection
+DisableMinimap
+DisableNewUi
 DissociateResourceBundleAction
 DocCommentGutterIconContextMenu
 Docker.AddDockerConnection
 Docker.AddDockerRegistry
 Docker.ComposeEditorGroup.SyncWithServiceView
+Docker.EditRegistryConfigAction
 Docker.Filter
 Docker.FilterStoppedContainers
 Docker.FilterUntaggedImages
+Docker.ImportContexts
+Docker.RegistryPullAction
+Docker.RegistryRefreshAction
+Docker.RegistryViewToolbar
 Docker.RemoteServer.DisconnectServer
 Docker.RemoteServers.Attach2Container
 Docker.RemoteServers.CommitContainer
@@ -777,6 +1108,8 @@ Docker.RemoteServers.DeleteNetwork
 Docker.RemoteServers.DeleteService
 Docker.RemoteServers.DeleteVolume
 Docker.RemoteServers.DownComposeApp
+Docker.RemoteServers.EditDeploymentConfig
+Docker.RemoteServers.EditServerConfig              <S-F4>
 Docker.RemoteServers.ExecInContainer
 Docker.RemoteServers.InspectContainerOrImage
 Docker.RemoteServers.PauseContainer
@@ -788,6 +1121,10 @@ Docker.RemoteServers.RemoveOrphans
 Docker.RemoteServers.RestartComposeApp
 Docker.RemoteServers.RestartContainer
 Docker.RemoteServers.ScaleComposeService
+Docker.RemoteServers.SelectContainerImage
+Docker.RemoteServers.ShowContainerFiles
+Docker.RemoteServers.ShowContainerProcesses
+Docker.RemoteServers.ShowImageLayers
 Docker.RemoteServers.StartAllComposeApp            <M-CR>
 Docker.RemoteServers.StartComposeService           <M-CR>
 Docker.RemoteServers.StartContainer                <M-CR>
@@ -801,6 +1138,7 @@ Docker.RemoteServersViewPopup
 Docker.RemoteServersViewPopup.Image
 Docker.RemoteServersViewToolbar
 Docker.RemoteServersViewToolbar.Top
+Docker.Services.Add
 DockPinnedMode
 DockToolWindow
 DockUnpinnedMode
@@ -817,22 +1155,27 @@ Documentation.ToggleShowInPopup
 Documentation.ViewExternal                         <S-F1>
 DomCollectionControl
 DomCollectionControl.Add                           <Ins>
-DomCollectionControl.Edit                          <F4>
-DomCollectionControl.Remove                        <Del>
-DomElementsTreeView.AddElement                     <Ins>
-DomElementsTreeView.AddElementGroup
-DomElementsTreeView.DeleteElement                  <Del>
-DomElementsTreeView.GotoDomElementDeclarationAction <F4>
-DomElementsTreeView.TreePopup
+DomCollectionControl.Edit                          <M-Down> <F4>
+DomCollectionControl.Remove                        <Del> <BS> <M-BS>
 DSM.Analyze
 DSM.DiggIntoDependenciesAction
 DSM.GoToNextCycle                                  <F2>
 DSM.LimitDependencies
+DSM.OpenDependencies
+DSM.OpenInEditor                                   <M-Down> <F4>
 DSM.Popup
+DSM.ToggleCycles
+DSM.ToggleFlattenPackages
+DSM.ToggleGradient
+DSM.ToggleModuleGroups
+DSM.ToggleModules
+DSM.TogglenPackages
 DSM.Toolbar
+DSM.ZoomIn                                         <M-k> <M-=>
+DSM.ZoomOut                                        <M-m> <M-->
 DumpFocusableComponentHierarchyAction
 DumpLookupElementWeights                           <M-A-S-W>
-DumpMLCompletionFeatures                           <M-A-S-0>
+DumpMLCompletionFeatures                           <M-A-S-9>
 DumpThreads
 DuplicatesForm.SendToLeft                          <M-1>
 DuplicatesForm.SendToRight                         <M-2>
@@ -843,22 +1186,15 @@ Dvcs.Log.Toolbar
 EditBookmark
 EditBookmarksGroup
 EditBreakpoint                                     <M-S-F8>
-EditBuildTypes
 EditCommitMessage
 EditCreateDeleteGroup
 EditCustomProperties
-EditCustomProperties_on_host
 EditCustomVmOptions
-EditCustomVmOptions_on_host
-EditEntityListenerBindingsAction
-EditFavorites
-EditFlavors
 EditInspectionSettings
-EditLibraryAndDependencies
 EditMacros
 EditMenu
 Editor.JSLibrariesMenu
-Editor.JSLibrariesMenu.LibraryList
+Editor.Search.Filter.Results
 EditorActions
 EditorAddCaretPerSelectedLine                      <A-S-G>
 EditorAddOrRemoveCaret                             button=1 clickCount=1 modifiers=576
@@ -910,8 +1246,10 @@ EditorFocusGutter                                  <A-S-6>
 EditorForwardParagraph
 EditorForwardParagraphWithSelection
 EditorGutterPopupMenu
+EditorGutterPopupMenu.Appearance
 EditorGutterToggleGlobalIndentLines
 EditorGutterToggleGlobalLineNumbers
+EditorGutterToggleGlobalStickyLines
 EditorGutterVcsPopupMenu
 EditorHungryBackSpace
 EditorIncreaseFontSize
@@ -926,10 +1264,10 @@ EditorKillToWordStart
 EditorLangPopupMenu
 EditorLeft                                         <Left> <C-B>
 EditorLeftWithSelection                            <S-Left>
-EditorLineEnd                                      <End> <M-Right> <C-E>
-EditorLineEndWithSelection                         <S-End> <M-S-Right>
-EditorLineStart                                    <Home> <M-Left> <C-A>
-EditorLineStartWithSelection                       <S-Home> <M-S-Left>
+EditorLineEnd                                      <M-Right> <C-E> <End>
+EditorLineEndWithSelection                         <M-S-Right> <S-End>
+EditorLineStart                                    <M-Left> <C-A> <Home>
+EditorLineStartWithSelection                       <M-S-Left> <S-Home>
 EditorLookupDown
 EditorLookupSelectionDown
 EditorLookupSelectionUp
@@ -963,11 +1301,13 @@ EditorPopupMenu2
 EditorPopupMenu3
 EditorPopupMenuAnalyze
 EditorPopupMenuDebug
+EditorPopupMenuDebugJava
 EditorPreviousWord                                 <A-Left> <A-C-B>
 EditorPreviousWordInDifferentHumpsMode
 EditorPreviousWordInDifferentHumpsModeWithSelection
 EditorPreviousWordWithSelection                    <A-S-Left> <A-C-S-B>
 EditorResetFontSize
+EditorResetFontSizeGlobal
 EditorReverseLines
 EditorRight                                        <Right> <C-F>
 EditorRightWithSelection                           <S-Right>
@@ -996,9 +1336,12 @@ EditorSortLines
 EditorSplitLine                                    <M-CR>
 EditorStartNewLine                                 <S-CR>
 EditorStartNewLineBefore                           <M-A-CR>
+EditorStickyLinesDisable
+EditorStickyLinesSettings
 EditorSwapSelectionBoundaries
 EditorTab                                          <Tab>
 EditorTabActionGroup
+EditorTabCompileGroup
 EditorTabPopupMenu
 EditorTabPopupMenuEx
 EditorTabsEntryPoint
@@ -1019,7 +1362,6 @@ EditorToggleShowWhitespaces
 EditorToggleStickySelection
 EditorToggleUseSoftWraps
 EditorToggleUseSoftWrapsInPreview
-EditorToggleVisualFormattingLayer
 EditorTranspose
 EditorUnindentSelection                            <S-Tab>
 EditorUnSelectWord                                 <A-Down>
@@ -1035,31 +1377,42 @@ EditSourceInNewWindow                              <S-F4>
 EditSourceNotInEditor
 EmacsStyleIndent
 Emmet
-EmmetNextEditPoint                                 <A-S-]>
+EmmetNextEditPoint                                 <A-C-Right>
 EmmetPreview
-EmmetPreviousEditPoint                             <A-S-[>
+EmmetPreviousEditPoint                             <A-C-Left>
 EmmetUpdateTag
 EmojiAndSymbols                                    <M-C- >
-EmulatorToolbar
 EnableCameraAction
 EnableMicrophoneAction
+EnableNewUi
 EnablePackageJsonMismatchedDependenciesNotification
 EnableScreenSharingAction
+EnableVoiceCallAction
 EncapsulateFields
 EncodingPanelActions
 EndpointsActions.ContextMenu
 EndpointsActions.FilterToolbar
 EndpointsActions.OptionsMenu
 EndpointsActions.Title
+EndpointsCompactListItems
+EndpointsShowFromLibraries
+EndpointsShowFromTests
+EndpointsShowModules
+EndpointsShowSidePanel
 ES6.Generate.Index
 EscapeEntities
 EscUnfollowUserAction                              <Esc>
 EslintImportCodeStyle
 EvaluateExpression                                 <A-F8>
+EvaluateLLMFeature
+ExcludeFromStubGeneration
 excludeFromSuite
 excludeFromTestNGSuite
 ExcludeFromValidation
 excludeGroup
+ExecutionTargets
+ExecutionTargets.Additional
+ExecutionTargetsToolbarGroup
 Exit                                               <M-Q>
 ExpandAll                                          <M-k> <M-=>
 ExpandAllRegions                                   <M-S-k> <M-S-=>
@@ -1069,6 +1422,7 @@ ExpandAllToLevel2                                  <M-A-j> <M-A-j>
 ExpandAllToLevel3                                  <M-A-j> <M-A-j>
 ExpandAllToLevel4                                  <M-A-j> <M-A-j>
 ExpandAllToLevel5                                  <M-A-j> <M-A-j>
+ExpandCollapseToggleAction
 ExpandDocComments
 ExpandExpandableComponent                          <S-CR> <M-k> <M-=>
 ExpandLiveTemplateByTab                            <Tab>
@@ -1082,7 +1436,7 @@ ExpandToLevel3                                     <M-j> <M-j>
 ExpandToLevel4                                     <M-j> <M-j>
 ExpandToLevel5                                     <M-j> <M-j>
 ExpandTreeNode                                     <k>
-ExperimentalToolbarActions
+ExplainNodeModulesLibrariesAction
 ExportImportGroup
 ExportSettings
 ExportTestResults
@@ -1151,26 +1505,29 @@ ExtractMethod                                      <M-A-M>
 ExtractMethodToolWindow.TreePopup
 ExtractModule
 ExtractSuperclass
-FavoritesViewPopupMenu
 FileChooser.Delete                                 <Del> <BS> <M-BS>
+FileChooser.GoBackward                             <M-[> <M-A-Left> button=4 clickCount=1 modifiers=0
+FileChooser.GoForward                              <M-]> <M-A-Right> button=5 clickCount=1 modifiers=0
 FileChooser.GotoDesktop                            <M-D>
 FileChooser.GotoHome                               <M-1>
-FileChooser.GotoJDK
 FileChooser.GotoModule                             <M-3>
+FileChooser.GoToParent                             <M-Up>
 FileChooser.GotoProject                            <M-2>
+FileChooser.GoToRoot                               <M-/>
 FileChooser.GoToWslHome
 FileChooser.LightEditGotoOpenedFile
 FileChooser.NewFile
 FileChooser.NewFolder                              <M-N>
 FileChooser.Refresh                                <M-A-Y>
 FileChooser.ShowHidden
+FileChooser.ToggleDetection
 FileChooser.TogglePathBar                          <M-P>
-FileChooserList
-FileChooserList.LevelUp                            <M-Up>
-FileChooserList.Root                               <M-/>
+FileChooserSettings
 FileChooserToolbar
 FileEditor.ImportToDatabase
 FileEditor.ImportToDatabase.Group
+FileEditor.OpenDataEditor
+FileEditor.OpenDataViewer
 FileExportGroup
 FileHistory.AnnotateRevision
 FileHistory.KeymapGroup
@@ -1184,6 +1541,8 @@ FileStructurePopup                                 <M-F12>
 FileTemplateSeparatorGroup
 FillParagraph
 Find                                               <M-F>
+FindDuplicatedIndexedFilesInNodeModulesAction
+FindInFiles.Results.ContextMenu
 FindInPath                                         <M-S-F>
 FindMenuGroup
 FindNext                                           <M-G>
@@ -1196,8 +1555,25 @@ FindUsagesMenuGroup
 FindWordAtCaret
 FixDocComment
 FixWSLFirewall
+Floating.CodeToolbar
+Floating.CodeToolbar.Disable
+Floating.CodeToolbar.Extract
+Floating.CodeToolbar.Surround
+Floating.CodeToolbar.SurroundWithIf
+Floating.CodeToolbar.SurroundWithTryCatch
+Floating.CodeToolbar.SurroundWithTryCatchFinally
 FloatMode
 FlowJS.Restart.All.Servers
+FlywayAddVersionedMigration
+FlywayGenerateDdlByEntities
+FlywayGenerateInitDdlSchema
+FlywayMoveToAnotherMigrationFile
+FlywayPreviewDialogActionGroup
+FlywayRemoveAndIgnore
+FlywayRemoveFromDdlIgnore
+FlyWayRemoveFromVersionedMigration
+FlywayRemoveFromVersionedMigrationActionGroup
+FlywayShowEntityDdl
 FocusEditor                                        <Esc>
 FoldingGroup
 fontEditorPreview.ToggleBoldFont
@@ -1207,26 +1583,29 @@ ForceRunToCursor                                   <M-A-F9>
 ForceStepInto                                      <A-S-F7>
 ForceStepOver                                      <A-S-F8>
 Forward                                            <M-]> <M-A-Right> button=5 clickCount=1 modifiers=0
+ForwardPortAction
+ForwardPortAndNavigateInBrowser
+FullLineGroup
 FullyExpandTreeNode                                <j>
 Gant.NewScript
 Generate                                           <M-N> <C-CR>
 Generate.Constructor.JavaScript
 Generate.GetAccessor.JavaScript
 Generate.GetSetAccessor.JavaScript
-Generate.Missing.Members.ES6                       <M-I>
-Generate.Missing.Members.TypeScript                <M-I>
+Generate.Missing.Members.ES6                       <C-I>
+Generate.Missing.Members.TypeScript                <C-I>
 Generate.SetAccessor.JavaScript
 GenerateAfterClassMethod
 GenerateBeforeClassMethod
 GenerateConstructor
 GenerateCopyright
+GenerateCoverageReport
 GenerateCreateUI
 GenerateDataMethod
 GenerateDbObjectGroup
 GenerateDTD
 GenerateEntityListenerMethods
 GenerateEquals
-GenerateExternalization
 GenerateFilterAction
 GenerateFromTestCreatorsGroup
 GenerateGetter
@@ -1238,8 +1617,8 @@ GenerateJavaEntitiesFromDatabaseAction
 GenerateJspFunctionAction
 GenerateJspGroup
 GenerateJspTagAction
+GenerateLogField
 GenerateModuleDescriptors
-GeneratePattern
 GeneratePersistenceMapping
 GenerateServletAction
 GenerateServletFilterGroup
@@ -1247,13 +1626,19 @@ GenerateSetter
 GenerateSetUpMethod
 GenerateSuperMethodCall
 GenerateTearDownMethod
+GenerateTestDataPathFiles
+GenerateTestDataPathMethods
 GenerateTestMethod
 GenerateXmlTag
-Generify
+GetJoinLinkAction
 Git.Add                                            <M-A-A>
 Git.Branch
-Git.Branches                                       <M-S-À>
+Git.Branches
 Git.Branches.List
+git.branches.popup.filter.by.action
+git.branches.popup.filter.by.repository
+Git.Branches.Popup.Settings
+Git.Branches.Popup.SpeedSearch
 Git.BranchOperationGroup
 Git.BrowseRepoAtRevision
 Git.ChangesView.AcceptTheirs
@@ -1268,6 +1653,7 @@ Git.Clone
 Git.Commit.And.Push.Executor                       <M-A-K>
 Git.Commit.Stage                                   <M-K>
 Git.CompareWithBranch
+Git.CompareWithTag
 Git.Configure.Remotes
 Git.ContextMenu
 Git.CreateNewBranch
@@ -1278,18 +1664,24 @@ Git.Fetch
 Git.FileActions
 Git.FileHistory.ContextMenu
 Git.Fixup.To.Commit
+Git.Hosting.Copy.Link.Group
+Git.Hosting.Open.In.Browser.Group
 Git.Ignore.File
 Git.Init
 Git.Interactive.Rebase
 Git.Log
-Git.Log.Branches.Change.Branch.Filter
+Git.Log.Branches.Change.Branch.Filter              button=1 clickCount=2 modifiers=0 <CR>
+Git.Log.Branches.Change.Branch.Filter.On.Selection
 Git.Log.Branches.GroupBy.Directory
 Git.Log.Branches.GroupBy.Repository
 Git.Log.Branches.Grouping.Settings
+Git.Log.Branches.Navigate.Log.To.Branch.On.Selection
+Git.Log.Branches.Navigate.Log.To.Selected.Branch   <A-F1>
 Git.Log.Branches.Settings
 Git.Log.ContextMenu
 Git.Log.ContextMenu.CheckoutBrowse
 Git.Log.DeepCompare
+Git.Log.Hide.Branches
 Git.Log.Toolbar
 Git.LogContextMenu
 Git.MainMenu
@@ -1300,7 +1692,9 @@ Git.MainMenu.RebaseActions
 Git.Menu
 Git.Merge
 Git.Merge.Abort
+Git.New.Branch.In.Log                              <M-A-N>
 Git.Ongoing.Rebase.Actions
+Git.OpenExcludeFile
 Git.Pull
 Git.PushUpToCommit
 Git.Rebase
@@ -1314,77 +1708,132 @@ Git.ResolveConflicts
 Git.Revert.Abort
 Git.Revert.In.Log
 Git.Reword.Commit                                  <F2> <S-F6>
+Git.Reword.ToolbarActions
+Git.SelectInGitLog
+Git.Show.Stage
+Git.Show.Stash
+Git.ShowBranches
 Git.Squash.Commits
 Git.Squash.Into.Commit
 Git.Stage.AcceptTheirs
 Git.Stage.AcceptYours
 Git.Stage.Add                                      <M-A-A>
 Git.Stage.Add.All
+Git.Stage.Add.No.Content
 Git.Stage.Add.Tracked
 Git.Stage.Compare.Local.Staged
 Git.Stage.Compare.Staged.Head
 Git.Stage.Compare.Staged.Local
 Git.Stage.Compare.Three.Versions
+Git.Stage.Configure
+Git.Stage.Disable
+Git.Stage.Enable
 Git.Stage.Index.File.Menu
 Git.Stage.Local.File.Menu
 Git.Stage.Merge
 Git.Stage.Reset                                    <M-A-Z>
 Git.Stage.Revert                                   <M-A-Z>
+Git.Stage.Show.Local
+Git.Stage.Show.Staged
+Git.Stage.Stash.Files
 Git.Stage.ThreeSideDiff
+Git.Stage.ToggleCommitAll
+Git.Stage.ToggleIgnored
 Git.Stage.Toolbar
 Git.Stage.Tree.Menu
 Git.Stage.Ui.Settings
 Git.Stash
 Git.Stash.Apply
 Git.Stash.ChangesBrowser.ContextMenu
-Git.Stash.Drop                                     <Del>
+Git.Stash.Drop                                     <Del> <BS> <M-BS>
 Git.Stash.Operations.ContextMenu
 Git.Stash.Pop
 Git.Stash.Refresh
 Git.Stash.Silently
 Git.Stash.UnstashAs
 Git.Tag
+Git.Toolbar.ShowMoreActions
 Git.Uncommit
 Git.Unstash
+GitBranchesTreePopupFilterSeparatorWithText
+GitBranchesTreePopupGroupByPrefixAction
+GitBranchesTreePopupResizeAction
+GitBranchesTreePopupShowRecentBranchesAction
+GitBranchesTreePopupTrackReposSynchronouslyAction
 GitCheckoutAction
 GitCheckoutAsNewBranch
 GitCheckoutFromInputAction
 GitCheckoutWithRebaseAction
 GitCompareWithBranchAction
 GitDeleteBranchAction
-Github.Accounts.AddAccount
-Github.Accounts.AddGHAccount
-Github.Accounts.AddGHAccountWithToken
-Github.Accounts.AddGHEAccount
+GitHub.Copy.Link
 Github.Create.Gist
 Github.Create.Pull.Request
 GitHub.MainMenu
-Github.PullRequest.Branch.Create
-Github.PullRequest.Branch.Update
+Github.Open.In.Browser
+Github.Pull.Request.Branch.Popup.Actions
+Github.Pull.Request.Branch.Update
+Github.Pull.Request.Review.In.Editor.Toggle
+Github.Pull.Request.Show.In.Toolwindow
 Github.PullRequest.Changes.MarkNotViewed
 Github.PullRequest.Changes.MarkViewed
 Github.PullRequest.Changes.Popup
-Github.PullRequest.Changes.Reload                  <M-F5>
 Github.PullRequest.Changes.Toolbar
-Github.PullRequest.Comments.Reload                 <M-F5>
+Github.PullRequest.Copy.Link
+Github.PullRequest.Details.Commit.Tree.ViewOptions
 Github.PullRequest.Details.Popup
-Github.PullRequest.Details.Reload                  <M-F5>
+Github.PullRequest.Details.Reload                  <M-R>
 Github.PullRequest.Diff.Comment.Create             <M-S-X>
+Github.PullRequest.Diff.Thread.View.Options
+Github.PullRequest.List.Reload                     <M-R>
+Github.PullRequest.Open.Link
 Github.PullRequest.Review.Submit
+Github.PullRequest.Show
 Github.PullRequest.Timeline.Popup
-Github.PullRequest.Timeline.Update                 <M-F5>
+Github.PullRequest.Timeline.Show
+Github.PullRequest.Timeline.Update                 <M-R>
+Github.PullRequest.ToolWindow.List.Popup
 Github.Share
 Github.Sync.Fork
 Github.View.Pull.Request
-GithubCopyPathProvider
+GitLab.Copy.Link
+GitLab.Create.Snippet
+GitLab.Main.Group
+GitLab.Merge.Request.Branch.Update
+GitLab.Merge.Request.Changes.MarkNotViewed
+GitLab.Merge.Request.Changes.MarkViewed
+GitLab.Merge.Request.Changes.Popup
+GitLab.Merge.Request.Copy.Link
+GitLab.Merge.Request.Create
+GitLab.Merge.Request.Details.Commit.Tree.ViewOptions
+GitLab.Merge.Request.Details.Popup
+GitLab.Merge.Request.Diff.Discussions.View.Options
+GitLab.Merge.Request.List.Actions
+GitLab.Merge.Request.List.Refresh                  <M-R>
+GitLab.Merge.Request.Open.Link
+GitLab.Merge.Request.Refresh                       <M-R>
+GitLab.Merge.Request.Review.Editor.Branch.Popup.Actions
+GitLab.Merge.Request.Show
+GitLab.Merge.Request.Show.In.Toolwindow
+GitLab.Merge.Request.Show.List
+GitLab.Merge.Request.Timeline.Error.Popup
+GitLab.Merge.Request.Timeline.Popup
+GitLab.Merge.Request.Timeline.ShowEvents
+GitLab.MergeRequest.Review.Mode.Toggle
+GitLab.MergeRequest.Review.Submit
+GitLab.Open.In.Browser
+GitMainToolbarQuickActions
 GitMergeBranchAction
-GitNewBranchAction
+GitMergeRebaseWidgetGroup
+GitNewBranchAction                                 <M-A-N>
 GitPullBranchAction$WithMerge
 GitPullBranchAction$WithRebase
 GitPushBranchAction
 GitRebaseBranchAction
 GitRenameBranchAction
 GitRepositoryActions
+GitShowDiffWithBranchAction
+GitUpdateSelectedBranchAction
 GotoAction                                         <M-S-A>
 GotoBookmark0                                      <C-0>
 GotoBookmark1                                      <C-1>
@@ -1447,7 +1896,7 @@ GotoPreviousBookmark
 GotoPreviousBookmarkInEditor
 GotoPreviousError                                  <S-F2>
 GotoRelated                                        <M-C-Up>
-GotoRow                                            <M-G>
+GotoRow                                            <M-L>
 GotoSuperMethod                                    <M-U>
 GotoSymbol                                         <M-A-O>
 GoToTab1
@@ -1465,11 +1914,16 @@ GotoTypeDeclaration                                <M-S-B> <C-S-B> button=1 clic
 GotoUrlAction                                      <M-S-\>
 Gradle.AddGradleDslDependencyAction
 Gradle.DependencyAnalyzer.GoTo
+Gradle.DependencyAnalyzer.OpenConfig
+Gradle.DownloadSources
 Gradle.ExecuteTask
 Gradle.GenerateGroup
 Gradle.ImportExternalProject
+Gradle.OpenProjectCompositeConfiguration
 Gradle.ProjectViewDependencyAnalyzer
 Gradle.RefreshDependencies
+Gradle.ShowDaemons
+Gradle.ToggleOfflineAction
 Gradle.ToolbarDependencyAnalyzer
 Gradle.View.ActionsToolbar.CenterPanel
 Gradle.View.ActionsToolbar.LeftPanel
@@ -1478,25 +1932,26 @@ Gradle.View.DependencyMenu
 Gradle.View.ModuleMenu
 Gradle.View.ProjectMenu
 Gradle.ViewDependencyAnalyzer
-GradleProjectStructureActions
-Graph.AlignNodes.Bottom
-Graph.AlignNodes.Center
-Graph.AlignNodes.Left
-Graph.AlignNodes.Middle
-Graph.AlignNodes.Right
-Graph.AlignNodes.Top
+Graph.ActualSize                                   <M-o> <M-/>
+Graph.AlignNodes.Bottom                            <S-B>
+Graph.AlignNodes.Center                            <S-C>
+Graph.AlignNodes.Left                              <S-L>
+Graph.AlignNodes.Middle                            <S-M>
+Graph.AlignNodes.Right                             <S-R>
+Graph.AlignNodes.Top                               <S-T>
 Graph.AlignNodesGroup
 Graph.AppearanceGroup
 Graph.ApplyCurrentLayout                           <S-F5>
 Graph.BehaviourGroup
 Graph.CommonLayoutGroup
+Graph.CopyDiagramSelectionToClipboard
 Graph.CopyEntireDiagramToClipboard
 Graph.Current.Node.Dependencies.Filter
 Graph.DefaultGraphPopup
 Graph.DefaultGraphToolbar
-Graph.Delete                                       <Del>
-Graph.DistributeNodes.Horizontally
-Graph.DistributeNodes.Vertically
+Graph.Delete                                       <Del> <BS> <M-BS>
+Graph.DistributeNodes.Horizontally                 <S-H>
+Graph.DistributeNodes.Vertically                   <S-V>
 Graph.DistributeNodesGroup
 Graph.EdgeRealizer.ArcEdgeRealizer
 Graph.EdgeRealizer.BezierEdgeRealizer
@@ -1546,8 +2001,17 @@ Graph.NetsLayoutGroup
 Graph.OrthogonalLayoutGroup
 Graph.RadialLayoutGroup
 Graph.RouteEdges                                   <F5>
+Graph.Show.Bridges
+Graph.Show.Edge.Labels
+Graph.ShowHideGrid
+Graph.ShowStructureViewForSelectedNode
 Graph.SnapToGrid
 Graph.TreeLayoutGroup
+Graph.ZoomIn                                       <k> <=>
+Graph.ZoomOut                                      <m> <->
+Graphs.KeymapGroup
+GridGeoViewer
+GridGeoViewerClose
 Groovy.CheckResources
 Groovy.CheckResources.Make
 Groovy.CheckResources.Rebuild
@@ -1557,22 +2021,25 @@ Groovy.NewScript
 GroovyGenerateGroup1
 GuiDesigner.AddComponent
 GuiDesigner.AddGroup
+GuiDesigner.AddTab
 GuiDesigner.ChooseLocale
 GuiDesigner.ComponentTreePopupMenu
-GuiDesigner.CreateComponent                        <A-Ins>
-GuiDesigner.DataBindingWizard
+GuiDesigner.CreateComponent                        <M-N> <C-CR>
+GuiDesigner.CreateListener                         <C-O>
 GuiDesigner.DecreaseIndent                         <S-Tab>
-GuiDesigner.DeleteComponent                        <Del>
-GuiDesigner.DeleteGroup                            <Del>
+GuiDesigner.DeleteComponent                        <Del> <BS> <M-BS>
+GuiDesigner.DeleteGroup                            <Del> <BS> <M-BS>
 GuiDesigner.Duplicate                              <M-D>
 GuiDesigner.EditComponent                          <F2>
 GuiDesigner.EditGroup                              <F2>
 GuiDesigner.EditorPopupMenu
+GuiDesigner.ExpandSelection                        <A-Up>
 GuiDesigner.Flatten
 GuiDesigner.FormSource
 GuiDesigner.GenerateMain
-GuiDesigner.GoToListener                           <M-A-B>
+GuiDesigner.GoToListener                           <M-A-B> button=1 clickCount=1 modifiers=768
 GuiDesigner.GroupButtons
+GuiDesigner.IncreaseIndent                         <Tab>
 GuiDesigner.MainToolbarActions
 GuiDesigner.Morph
 GuiDesigner.NewActions
@@ -1581,9 +2048,12 @@ GuiDesigner.PaletteComponentPopupMenu
 GuiDesigner.PaletteGroupPopupMenu
 GuiDesigner.PreviewForm
 GuiDesigner.PropertyInspectorPopupMenu
-GuiDesigner.QuickJavadoc                           <M-Q>
+GuiDesigner.QuickJavadoc                           <F1> <C-J> button=2 clickCount=1 modifiers=128
 GuiDesigner.ReloadCustomComponents
 GuiDesigner.ResetValue
+GuiDesigner.ShowComponentTags
+GuiDesigner.ShowGrid
+GuiDesigner.ShrinkSelection                        <A-Down>
 GuiDesigner.SurroundPopup                          <M-A-T>
 GuiDesigner.UngroupButtons
 Help.JetBrainsTV
@@ -1606,12 +2076,16 @@ hg4idea.file.menu
 hg4idea.Graft.Continue
 hg4idea.merge.files
 hg4idea.MergeWithRevision
+hg4idea.mq.ShowUnAppliedPatches
 hg4idea.pull
+hg4idea.QDelete                                    <Del> <BS> <M-BS>
 hg4idea.QFinish
+hg4idea.QFold                                      <A-S-D>
 hg4idea.QGoto
 hg4idea.QGotoFromPatches                           <A-S-G>
 hg4idea.QImport
 hg4idea.QPushAction                                <A-S-P>
+hg4idea.QRefresh                                   <M-R>
 hg4idea.QRename
 hg4idea.Rebase.Abort
 hg4idea.Rebase.Continue
@@ -1623,19 +2097,45 @@ hg4idea.UpdateToRevision
 Hibernate.SessionFactorySettings
 HideActiveWindow                                   <S-Esc>
 HideAllWindows                                     <M-S-F12>
+HideCoverage
 HideSideWindows
 HidpiInfo
 HierarchyGroup
+HierarchyPopupMenu.Common
 HighlightUsagesInFile                              <M-S-F7>
 HippieBackwardCompletion                           <A-S-/>
 HippieCompletion                                   <A-/>
+HostCodeWithMeCallMainGroup
+HostCodeWithMeMainGroup
+HostCodeWithMeSubMenuGroup
+HostCWMManageLicenseGroup
+Hotswap
 hprof-viewer
+HtmlAddTableColumnAfter
+HtmlAddTableColumnBefore
+HtmlTableCellNavigateDown
+HtmlTableCellNavigateLeft
+HtmlTableCellNavigateRight
+HtmlTableCellNavigateUp
 HTTP.Request.NewFile
+HttpClient.Add
+HttpClient.Add.AuthConfig
+HttpClient.Add.Private.Variable
+HttpClient.Add.Public.Variable
 HTTPClient.AddRequest
+HTTPClient.ClearBrowserCookies
 HTTPClient.Convert
 HTTPClient.CopyResponseBody
+HTTPClient.CopyUrl.MultiResponseConsole
+HttpClient.LLM.Actions
 HTTPClient.NewRequestInToolMenuAction
+HTTPClient.OpenCollection
+HTTPClient.Preview
+HTTPClient.Preview.InlinePdf
+HTTPClient.PreviewHtml.NavigateBack                <Left> <C-B>
+HTTPClient.PreviewHtml.NavigateForward             <Right> <C-F>
 HTTPClient.RunAll
+HTTPClient.Toolbar.ProvidedActions
 HTTPClientConvertToCurlAndCopy
 HTTPClientGroup
 HTTPClientNewEnvironmentFile
@@ -1649,31 +2149,52 @@ Images.ChangeBackground
 Images.ConvertSvgToPng
 Images.EditExternalEditorPath
 Images.EditExternally                              <M-A-F4>
+Images.Editor.ActualSize                           <M-o> <M-/>
+Images.Editor.FitZoomToWindow
+Images.Editor.ToggleGrid                           <M-Þ>
+Images.Editor.ZoomIn                               <M-k> <M-=>
+Images.Editor.ZoomOut                              <M-m> <M-->
 Images.EditorPopupMenu
 Images.EditorToolbar
 Images.ImageViewActions
 Images.SetBackgroundImage
-Images.Thumbnails.EnterAction
+Images.ShowBorder
+Images.ShowThumbnails
+Images.Thumbnails.EnterAction                      <CR>
+Images.Thumbnails.Hide                             <M-W>
+Images.Thumbnails.ToggleFileName
+Images.Thumbnails.ToggleFileSize
+Images.Thumbnails.ToggleRecursive                  <A-j>
+Images.Thumbnails.ToggleTagsPanelName
+Images.Thumbnails.UpFolder                         <BS>
 Images.ThumbnailsPopupMenu
 Images.ThumbnailsToolbar
 Images.ThumbnailViewActions
+Images.ToggleTransparencyChessboard
 ImagesRootGroup
 ImplementMethods                                   <C-I>
+ImportCoverage
 ImportModule
 ImportModuleFromImlFile
 ImportProfilerResultsFromHistory
+ImportProject
 ImportSettings
 ImportTests
 ImportTestsFromFile
+InactiveStopActionPlaceholder
 IncomingChanges.Refresh
 IncomingChangesToolbar
-IncreaseColumnWidth                                <M-A-S-Right>
+IncreaseColumnWidth                                <A-C-Right>
 IncrementalSearch
 IncrementWindowHeight                              <A-C-Down>
 IncrementWindowWidth                               <A-C-Right>
+IndexingDiagnosticGroup
 InferNullity
 InheritanceToDelegation
+InlayMenu
 Inline                                             <M-A-N>
+InlineCompletion
+InsertInlineCompletionAction                       <Tab>
 InsertLiveTemplate                                 <M-J>
 InspectCode
 InspectCodeActionInPopupMenus
@@ -1697,14 +2218,17 @@ IntroduceTypeParameter
 IntroduceVariable                                  <M-A-V>
 InvalidateCaches
 InvertBoolean
-J2EEGenerateGroup
 J2EEViewPopupMenu
 JasmineGenerateAfterEachMethodAction
 JasmineGenerateBeforeEachMethodAction
 JasmineGenerateNewSpecAction
 JasmineGenerateNewSuiteAction
 Java.BuildMenu
+Java.ImportFrom.Group
+Java.MarkRootGroup
+Java.ProjectTemplate.Group
 JavaCompileGroup
+JavaControlBreak
 JavaDebuggerActions
 Javaee.Deploy
 Javaee.KeepDeployedAfterDisconnect
@@ -1713,39 +2237,61 @@ Javaee.Undeploy
 JavaeeEditorGenerateGroup
 JavaeeMigrationGroup
 JavaeeRunDeploymentViewToolbar
+JavaeeRunToolWindowToolbar
 JavaFxCreateActions
 JavaGenerateGroup1
 JavaGenerateGroup2
 JavaMethodHierarchyPopupMenu
 JavaNewProjectOrModuleGroup
+JavaScript.Debugger.ReloadInBrowser
+JavaScript.Debugger.RestartFrame
+JavaScript.Debugger.ToggleExceptionBreakpoint
 Javascript.Linters.EsLint.Fix
 Javascript.Linters.StandardJS.Fix
+JavaScriptDebugger.HideActionsGroup
+JavaScriptDebugger.OpenUrl
+JavaSoftExit
+Jdbc.OpenConsole.Any                               <M-S-F10>
+Jdbc.OpenConsole.New                               <M-S-L>
+Jdbc.OpenConsole.New.Generate                      <M-S-L>
+Jdbc.OpenEditor.Console                            <M-Down> <F4>
+Jdbc.OpenEditor.Data                               <M-Down> <F4>
+Jdbc.OpenEditor.DDL                                <M-B> button=1 clickCount=1 modifiers=256 Force touch button=2 clickCount=1 modifiers=0
+Jdbc.OpenEditor.Files
+Jdbc.OpenEditor.Grid.DDL                           <M-C-Up>
 JoinCallAction
-jpa.AddJpaProviderSupport
 Jpa.AssignDataSources
-Jpa.Model.Generation.Scripts
+Jpa.OpenConsole                                    <M-S-F10>
 JpaViewPopupMenu
+JpbCreateUJpaEntityFromTable
 JS.TypeScript.Compile
 JS.TypeScript.Include.Generated.Declarations
 JShell.Console
 JsonCopyPointer
+JsonJacksonReformatAction
 JsonPathEvaluateAction
-JsonPathExportEvaluateResultAction                 <A-O>
+JsonPathExportEvaluateResultAction                 <C-O>
 JspActions
 JsTestFrameworkCodeGeneratorGroup
+JSTestRunLineMarkersAdditionalActionGroup
 JumpToColorsAndFonts
 JumpToLastChange                                   <M-S-BS>
 JumpToLastWindow                                   <F12>
 JumpToNextChange
 junit.add.to.pattern.group
 junit.exclude.group
+KeepTabOpen
 Kotlin.ClearScratch
+Kotlin.Gradle.ShowDslLogs
 Kotlin.NewFile
 Kotlin.NewScript
-Kotlin.NewWorksheet
 Kotlin.RunScratch                                  <M-A-W>
 Kotlin.StopScratch
+Kotlin.XDebugger.Actions
+Kotlin.XDebugger.CoroutinesDump
+Kotlin.XDebugger.ToggleKotlinVariableView
 KotlinCodeMigration
+KotlinCodeMigrationToggle
 KotlinConsoleREPL
 KotlinGenerateDataMethod
 KotlinGenerateEqualsAndHashCode
@@ -1760,19 +2306,79 @@ KotlinGenerateTestMethod
 KotlinGenerateToString
 KotlinMavenGenerate
 KotlinRefactoringTesting
+KotlinShellExecute                                 <M-CR>
 KotlinToolsGroup
+KtorGenerateOpenApiAction
+Kubernetes.AddContext
+Kubernetes.AddContexts
+Kubernetes.AddServiceActions
+Kubernetes.AllNamespaces
+Kubernetes.Apply
+Kubernetes.AttachContext
+Kubernetes.ClusterInteractionActions
+Kubernetes.ClusterResourceWatcher
+Kubernetes.CommonNodeActions
+Kubernetes.CompareWithCluster
+Kubernetes.ConfigureExternalSchema
+Kubernetes.ConfigureHelmParameters
+Kubernetes.CreateNewSecret
+Kubernetes.CreateResource
+Kubernetes.CustomizeNamespaces
+Kubernetes.CustomizeNotifications
+Kubernetes.Delete
+Kubernetes.DeleteResource
+Kubernetes.DeploymentActions
+Kubernetes.DeploymentDownloadLog
+Kubernetes.DeploymentFollowLog
+Kubernetes.DescribeResource
+Kubernetes.FindUsages
+Kubernetes.HelmActions
+Kubernetes.HelmCreateChart
+Kubernetes.HelmDependencyUpdate
+Kubernetes.HelmGenerateDependency
+Kubernetes.HelmLint
+Kubernetes.HelmTemplateDiff
+Kubernetes.HowToInstallKubectlAction
+Kubernetes.InstallKubectl
+Kubernetes.MoreActions
+Kubernetes.Namespaces
+Kubernetes.OpenKubeConfig
+Kubernetes.PasteContextContent
+Kubernetes.PodActions
+Kubernetes.PodDownloadLog
+Kubernetes.PodFollowLog
+Kubernetes.PodForwardPorts
+Kubernetes.PodOpenConsole
+Kubernetes.PodRunShell
+Kubernetes.RefreshConfiguration
+Kubernetes.RefreshModel                            <M-R>
+Kubernetes.RefreshResources
+Kubernetes.RefreshResourcesDumbAwareAction
+Kubernetes.ReloadContent
+Kubernetes.ResourceActions
+Kubernetes.SetCurrentContext
+Kubernetes.ShowSettings
+Kubernetes.StopPortForwarding
+Kubernetes.ToggleKubeConfigWatcher
+Kubernetes.ToggleWatcher
+Kubernetes.ViewYAML
 LangCodeInsightActions
 LanguageSpecificFoldingGroup
-LayoutEditor.AddSampleData
+LayoutsGroup
+LearnGroup
 LearnMore
 LeaveCallAction
 LeftToolbarSideGroup
-LeftToolbarSideGroupXamarin
-LegacyNewAndroidComponent
-Library.Properties
-LibraryProperties
+LetsPlot.Charts.Toolbar.Actions
 LightEditModePopup
 LightEditOpenFileInProject
+lineprofiler.CloseAnnotations
+lineprofiler.ShowAnnotations
+LiquibaseDatabaseActions
+LiquibaseDatabaseViewToolbar
+LiquibasePreviewDialogActionGroup
+LiquibaseRemoveAndIgnore
+LiquibaseRemoveFromChangeLog
 List-scrollDown                                    <Pagedown>
 List-scrollDownExtendSelection                     <S-Pagedown>
 List-scrollUp                                      <Pageup>
@@ -1790,9 +2396,13 @@ List-selectPreviousColumnExtendSelection           <S-Left>
 List-selectPreviousRow                             <Up> <C-P>
 List-selectPreviousRowExtendSelection              <S-Up>
 ListActions
+llm.inline.completion.DumpLastSessionLog
+LLMGenerateMicroservicesExample
 Load.V8.Heap.Snapshot
+LoadConfigurationAction
 LoadUnloadModules
 LocalChangesView.GearActions
+LocalChangesView.ShowOnDoubleClick
 LocalHistory
 LocalHistory.MainMenuGroup
 LocalHistory.PutLabel
@@ -1801,42 +2411,80 @@ LocalHistory.ShowSelectionHistory
 LocalHistory.Vcs.Operations.Popup.Group
 Log.FileHistory.KeymapGroup
 Log.KeymapGroup
+Log.Unsorted.KeymapGroup
 LogDebugConfigure
-LogDebugConfigure_on_host
 LogFocusRequests
-LogTraceScenarios
 LombokActionGroup
 LookupActions
 Macros
 MacrosGroup
+main.toolbar.Filename
+main.toolbar.git.Branches
+main.toolbar.git.MergeRebase
+main.toolbar.Project
 MainMenu
+MainMenuAsSeparateToolbarAction
 MainMenuButton.ShowMenu
 MaintenanceAction                                  <M-A-S-/>
 MaintenanceGroup
 MainToolBar
+MainToolbarCenter
+MainToolbarGeneralActionsGroup
+MainToolbarLeft
+MainToolbarNewUI
+MainToolbarPerforceVCSGroup
 MainToolbarPopupActions
+MainToolbarQuickActions
+MainToolbarQuickActions.General
+MainToolbarQuickActions.Run
+MainToolbarQuickActions.VCS
+MainToolbarRight
 MainToolBarSettings
-MakeAllJarsAction
-MakeJarAction
+MainToolbarVCSGroup
 MakeModule
 MakeStatic
 ManageProjectTemplates
 ManageRecentProjects
 ManageTargets
 MarkAsContentRoot
+Markdown.ConfigurePandoc
 Markdown.EditorContextMenuGroup
 Markdown.Export
 Markdown.Extensions.CleanupExternalFiles
-Markdown.GoogleDocsImport
+Markdown.GenerateTableOfContents
 Markdown.ImportFromDocx
-Markdown.Insert                                    <A-Ins>
+Markdown.Insert                                    <M-N> <C-CR>
+Markdown.InsertEmptyTable
 Markdown.InsertGroup
-Markdown.Layout.EditorAndPreview
-Markdown.Layout.EditorOnly
-Markdown.Layout.PreviewOnly
+Markdown.OpenDevtools
+Markdown.Preview.DecreaseFontSize
+Markdown.Preview.FontSize
+Markdown.Preview.IncreaseFontSize
+Markdown.Preview.ResetFontSize
 Markdown.Styling.CreateLink                        <M-S-U>
 Markdown.Styling.CreateOrChangeList
 Markdown.Styling.SetHeaderLevel
+Markdown.Table.ColumnAlignmentActions
+Markdown.Table.InsertRow.InsertAbove
+Markdown.Table.InsertRow.InsertBelow
+Markdown.Table.InsertTableColumn.InsertAfter
+Markdown.Table.InsertTableColumn.InsertBefore
+Markdown.Table.RemoveCurrentColumn
+Markdown.Table.RemoveCurrentRow
+Markdown.Table.SelectCurrentColumn.SelectContentCells
+Markdown.Table.SelectRow
+Markdown.Table.SetColumnAlignment.Center
+Markdown.Table.SetColumnAlignment.Left
+Markdown.Table.SetColumnAlignment.Right
+Markdown.Table.SwapColumns.SwapWithLeftColumn
+Markdown.Table.SwapColumns.SwapWithRightColumn
+Markdown.Table.SwapRows.SwapWithAbove
+Markdown.Table.SwapRows.SwapWithBelow
+Markdown.TableActions
+Markdown.TableColumnActions
+Markdown.TableColumnActions.ColumnAlignmentActions.Popup
+Markdown.TableContextMenuGroup
+Markdown.TableRowActions
 Markdown.Toolbar.Floating
 Markdown.Toolbar.Left
 Markdown.Toolbar.Right
@@ -1852,20 +2500,29 @@ Maven.AddFileAsMavenProject
 Maven.AddManagedFiles
 Maven.AfterCompile
 Maven.AfterRebuild
+Maven.AlwaysShowArtifactId
 Maven.AssignShortcut
 Maven.BaseProjectMenu
 Maven.BeforeCompile
 Maven.BeforeRebuild
 Maven.BeforeRun
 Maven.BuildMenu
+Maven.CollapseAll                                  <M-m> <M-->
+Maven.CreateRunConfiguration
 Maven.DependencyAnalyzer.GoTo
+Maven.DependencyAnalyzer.OpenConfig
 Maven.DependencyMenu
 Maven.DownloadAllDocs
 Maven.DownloadAllGroup
 Maven.DownloadAllGroupPopup
 Maven.DownloadAllSources
 Maven.DownloadAllSourcesAndDocs
+Maven.DownloadSelectedDocs
+Maven.DownloadSelectedSources
+Maven.DownloadSelectedSourcesAndDocs
+Maven.EditRunConfiguration
 Maven.ExecuteGoal
+Maven.ExpandAll                                    <M-k> <M-=>
 Maven.GenerateGroup
 Maven.GlobalProjectMenu
 Maven.GroupProjects
@@ -1873,46 +2530,81 @@ Maven.IgnoreProjects
 Maven.NavigatorActionsToolbar
 Maven.NavigatorDependencyAnalyzer
 Maven.NavigatorProjectMenu
+Maven.OpenSettingsXml
+Maven.ProfileMenu
+Maven.ProfilesMenu
 Maven.ProjectViewDependencyAnalyzer
 Maven.RefactoringGroup
 Maven.Reimport
 Maven.ReimportProject
 Maven.RemoveManagedFiles
+Maven.RemoveRunConfiguration
+Maven.RepositoryMenu
+Maven.ResetProfiles
 Maven.RunBuild
+Maven.RunConfigurationMenu
+Maven.ShowBasicPhasesOnly
+Maven.ShowEffectivePom
+Maven.ShowIgnored
+Maven.ShowSettings
+Maven.ShowSettingsGroup
+Maven.ShowVersions
+Maven.SyncIncrementally
 Maven.TasksGroup
+Maven.ToggleLookNested
+Maven.ToggleOffline
+Maven.ToggleProfile
+Maven.ToggleSkipTests
 Maven.Uml.Exclude                                  <S-Del>
+Maven.UpdateFolders
+Maven.UpdateFoldersForProject
+Maven.UpdateLocalIndex
 Maven.ViewDependencyAnalyzer
 MaximizeActiveDialog
 MaximizeEditorInSplit
 MaximizeToolWindow                                 <M-S-Þ>
+MeetNewUIAction
 MemberPushDown
 MembersPullUp
 Memory.CalculateRetainedSize
 MemoryView.ClassesPopupActionGroup
+MemoryView.EnableTrackingWithClosedWindow
 MemoryView.JumpToTypeSource
 MemoryView.SettingsPopupActionGroup
+MemoryView.ShowAllocationStackTrace
+MemoryView.ShowInstances
 MemoryView.ShowInstancesFromDebuggerTree
+MemoryView.ShowNewInstances
+MemoryView.ShowOnlyTracked
 MemoryView.ShowOnlyWithDiff
+MemoryView.ShowOnlyWithInstances
 MemoryView.SwitchUpdateMode
 MemoryView.TrackingAction.NewInstancesTracking
 MergeAllWindowsAction
-MergeSettings
+MergeMenuWithWindowTitleAction
 MethodDown                                         <C-S-Down>
 MethodDuplicates
 MethodHierarchy                                    <M-S-H>
 MethodHierarchy.BaseOnThisMethod                   <M-S-H>
-MethodHierarchy.ImplementMethodAction              <M-I>
-MethodHierarchy.OverrideMethodAction               <M-O>
+MethodHierarchy.ImplementMethodAction              <C-I>
+MethodHierarchy.OverrideMethodAction               <C-O>
 MethodHierarchyPopupMenu
 MethodOverloadSwitchDown                           <A-Down>
 MethodOverloadSwitchUp                             <A-Up>
 MethodUp                                           <C-S-Up>
+MicroservicesExampleOpenInScratchFile
+MicroservicesExamplesBoilerplateToggle
+MicroservicesExamplesChangeLanguage
+MicroservicesExamplesChangeVersion
+MicroservicesExamplesOptionsMenu
+MicroservicesExamplesToolbar
 MigrateKtorAction
 MigrationMenu
 MigrationMenu1
 MinimizeCurrentWindow                              <M-M>
 ModifyObject                                       <M-F6>
 ModuleSettings
+MoreRunToolbarActions
 Move                                               <F6>
 MoveAttributeInAction
 MoveAttributeOutAction
@@ -1921,19 +2613,19 @@ MoveElementLeft                                    <M-A-S-Left>
 MoveElementRight                                   <M-A-S-Right>
 MoveLineDown                                       <A-S-Down>
 MoveLineUp                                         <A-S-Up>
+MoveMinimap
 MoveModuleToGroup
 MoveStatementDown                                  <M-S-Down>
 MoveStatementUp                                    <M-S-Up>
 MoveTabDown
 MoveTabRight
+MoveToAnotherLiquibaseChangeLogFile
 Mq.Patches.ContextMenu
 Mq.Patches.Toolbar
-NavBar-cancel                                      <Esc>
-NavBar-navigate                                    <M-Down> <F4>
 NavBar-return                                      <CR>
 NavBar-selectDown                                  <Down> <C-N>
-NavBar-selectEnd                                   <End> <M-Right> <C-E>
-NavBar-selectHome                                  <Home> <M-Left> <C-A>
+NavBar-selectEnd                                   <M-Right> <C-E> <End>
+NavBar-selectHome                                  <M-Left> <C-A> <Home>
 NavBar-selectLeft                                  <Left> <C-B>
 NavBar-selectRight                                 <Right> <C-F>
 NavBar-selectUp                                    <Up> <C-P>
@@ -1946,15 +2638,17 @@ NavbarPopupMenu
 NavBarToolBar
 NavBarToolBarOthers
 NavBarVcsGroup
+NavigateInBrowser
 NavigateInFileGroup
-NewAction
-NewAndroidImageAsset
-NewAndroidVectorAsset
 NewClass
 newConfigurationDebugClass
+newConfigurationDefaultProfilerExecutorGroupContextActionId
 newConfigurationRunClass
+newConfigurationRunCoverage
 NewDialog
 NewDir
+NewDockerfile
+NewEditorConfigFile
 NewElement                                         <M-N> <C-CR>
 NewElementInMenuGroup
 NewElementSamePlace                                <A-C-N>
@@ -1971,6 +2665,7 @@ NewJavaFXApplication
 NewJavaScriptFile
 NewJavaSpecialFile
 NewJigsawModuleDiagram
+NewMicroservices
 NewMigration
 NewModule
 NewModuleInfo
@@ -1978,20 +2673,23 @@ NewModuleInGroup
 NewModulesDiagram
 NewPackageInfo
 NewPackageJsonFile
-NewPlantUMLFile
 NewPrivateEnvironmentFile
+NewProject
 NewProjectOrModuleGroup
 NewPublicEnvironmentFile
 NewScratchBuffer
 NewScratchFile                                     <M-S-N>
 NewStylesheetFile
 NewToolbarActions
-NewToolbarActionsXamarin
+NewTypeScriptConfigFile
 NewTypeScriptFile
+NewUiRunWidget
+NewWebDevelopment
 NewXml
 NewXmlDescriptor
 NextDiff                                           <F7>
 NextEditorTab                                      <C-S-Right>
+NextInlineCompletionSuggestionAction               <A-]>
 NextLessonAction
 NextOccurence                                      <M-A-Down>
 NextParameter                                      <Tab>
@@ -2001,26 +2699,53 @@ NextTab                                            <M-S-]> <C-Right>
 NextTemplateParameter
 NextTemplateVariable                               <Tab> <CR>
 NextWindow                                         <M-À>
+NodeServicesProfilerAction
+NotebookOutputCollapseActions
+NotebookOutputCollapseAllAction
+NotebookOutputCollapseAllInCellAction
+NotebookOutputCollapseAllInSelectedCellsAction
+NotebookOutputCollapseSingleInCellAction
 Notifications
-OasEndpointsSidePanelSaveAction                    <A-O>
+OasEndpointsSidePanelSaveAction                    <C-O>
 OnlineDocAction
 openAssertEqualsDiff                               <M-D>
 OpenBlankEditorInBlankDiffWindow
+OpenBookmarkGroup                                  <M-Down> <F4>
+OpenCallWindowAction
 OpenEditorInOppositeTabGroup
 OpenElementInNewWindow
 OpenFile
 OpenFileEditorInBlankDiffWindow
+OpenInAssociatedApplication
+OpenInBrowser
+OpenInBrowserEditorContextBarGroupAction
+OpenInBrowserGroup
 OpenInRightSplit                                   <S-CR> button=1 clickCount=2 modifiers=512
+OpenInSceneBuilder
+OpenMinimapSettings
+OpenModuleSettings                                 <M-Down> <F4>
 OpenMouseWheelSmoothScrollSettings
+OpenPersistenceERDiagramAction
+OpenPortForwardingToolwindowAction
 OpenProjectGroup
 OpenProjectWindows
 OpenRecentEditorInBlankDiffWindow
+OpenRemoteDevelopment
+OpenRewrite.Create.New.Migration
+OpenRewrite.Create.Recipe.File
+OpenRewrite.Hide.Migration.Action
+OpenRewrite.Migration.Action
 OptimizeImports                                    <A-C-O>
+org.editorconfig.configmanagement.generate.EditorConfigGenerateLanguagePropertiesAction
 org.intellij.plugins.markdown.ui.actions.scrolling.AutoScrollAction
 org.intellij.plugins.markdown.ui.actions.styling.HeaderDownAction
 org.intellij.plugins.markdown.ui.actions.styling.HeaderUpAction
 org.intellij.plugins.markdown.ui.actions.styling.InsertImageAction <M-U>
 org.intellij.plugins.markdown.ui.actions.styling.MarkdownIntroduceLinkReferenceAction
+org.intellij.plugins.markdown.ui.actions.styling.ToggleBoldAction <M-B>
+org.intellij.plugins.markdown.ui.actions.styling.ToggleCodeSpanAction <M-S-C>
+org.intellij.plugins.markdown.ui.actions.styling.ToggleItalicAction <M-I>
+org.intellij.plugins.markdown.ui.actions.styling.ToggleStrikethroughAction <M-S-S>
 org.jetbrains.plugins.groovy.actions.generate.accessors.GroovyGenerateGetterAction
 org.jetbrains.plugins.groovy.actions.generate.accessors.GroovyGenerateGetterSetterAction
 org.jetbrains.plugins.groovy.actions.generate.accessors.GroovyGenerateSetterAction
@@ -2033,23 +2758,13 @@ org.jetbrains.plugins.notebooks.visualization.r.inlays.components.ClearOutputAct
 org.jetbrains.plugins.notebooks.visualization.r.inlays.components.CopyImageToClipboardAction
 org.jetbrains.plugins.notebooks.visualization.r.inlays.components.InlayOutputToolbarActions
 org.jetbrains.plugins.notebooks.visualization.r.inlays.components.SaveOutputAction
-org.jetbrains.security.actions.AnalyzeVulnerableDependencies
-org.jetbrains.security.toolwindow.tree.actions.FindUsagesAction <A-F7>
-org.jetbrains.security.toolwindow.tree.actions.NavigateToSource <F4>
-org.jetbrains.security.toolwindow.tree.actions.RefreshAction
-org.plantuml.idea.action.DisplayLinksBorderToggleAction
-org.plantuml.idea.action.DisplaySvgToggleAction
-org.plantuml.idea.action.ImageHighlightToggleAction
-org.plantuml.idea.action.RemoteRenderingToggleAction
-org.plantuml.idea.preview.editor.editorLayout.EditorAndPreviewLayoutChangeAction
-org.plantuml.idea.preview.editor.editorLayout.EditorOnlyLayoutChangeAction
-org.plantuml.idea.preview.editor.editorLayout.HorizontalSplitLayoutChangeAction
-org.plantuml.idea.preview.editor.editorLayout.PreviewOnlyLayoutChangeAction
 Other.KeymapGroup
 OtherMenu
 OverrideFileTypeAction
 OverrideMethods                                    <C-O>
-PackageChecker.Toolwindow.ToolBar
+PackageChecker.AnalyzeActions
+PackageChecker.ProblemTab.ToolBar
+PackageChecker.ProblemTab.ToolBar.ShowSafe
 PackageChecker.Toolwindow.Tree.Popup
 PackageFile                                        <M-S-F9>
 PairFileActions
@@ -2060,45 +2775,41 @@ PasteMultiple                                      <M-S-V>
 Patch.MainMenu
 Pause
 PauseOutput
+PCAnalyzeVulnerableDependencies
+PCFindUsagesAction                                 <A-F7>
+PCNavigateToSource                                 <M-Down> <F4>
+PCOnlyVulnerableToggleAction
+PCRefreshAction
 Perforce.Force.Refresh
 Perforce.Shelve
 Perforce.SyncToRevision
+Perforce.Toolbar
+Perforce.Toolbar.PerforceToolbarWidgetAction
+Perforce.Toolbar.ShowMoreActions
+Perforce.Toolbar.WorkspaceAction
 Perforce.Unshelve
 Perforce.Unshelve.And.Delete
+PerforceCheckLoginStateAction
 PerforceDirect.Edit                                <M-A-E>
 PerforceDirect.Menu
 PerforceEnableIntegration
 Performance.ActivityMonitor
+Performance.DumpThreads
+Performance.MemTester
+performancePlugin.ExecuteScriptAction
+performancePlugin.OpenIndexingDiagnosticsAction
+performancePlugin.ProfileIndexingAction
 performancePlugin.ShowMemoryDialogAction
+performancePlugin.StartAsyncProfilerAction
 PinActiveEditorTab
 PinActiveTab
 PinActiveTabToggle
 PinToolwindowTab
-PlantUML.About
-PlantUML.AutoHideToolWindowToggle
-PlantUML.AutoPoup
-PlantUML.AutoRender
-PlantUML.CopyToClipboard
-PlantUML.DoNotDisplayErrorsToggle
-PlantUML.EditorLayout
-PlantUML.NewPlantUML
-PlantUML.NextPage
-PlantUML.PrevPage
-PlantUML.Reload                                    <M-A-S-G>
-PlantUML.SaveAllToFile
-PlantUML.SaveToFile
-PlantUML.Settings
-PlantUML.ShowSettings
-PlantUML.Toolbar
-PlantUML.Update                                    <M-A-S-F>
-PlantUML.ZoomActual
-PlantUML.ZoomIn
-PlantUML.ZoomOut
 PlanViewGroup
 PlaybackLastMacro
 PlaySavedMacrosAction
+Playwright.ModifyConfigFile
 plugin.InstallFromDiskAction
-PluginDeployActions
 popup@BookmarkContextMenu
 popup@ExpandableBookmarkContextMenu
 PopupHector                                        <M-A-S-H>
@@ -2109,7 +2820,12 @@ PopupMenu-selectNext                               <Down> <C-N>
 PopupMenu-selectParent                             <Left> <C-B>
 PopupMenu-selectPrevious                           <Up> <C-P>
 PopupMenuActions
+PortForwardingPortGroup
+PortForwardingSuggestionGroup
 PowerSaveGroup
+PresentationAssistantQuickSettingsGroup
+PrettierImportCodeStyleAction
+PrevInlineCompletionSuggestionAction               <A-[>
 PreviousDiff                                       <S-F7>
 PreviousEditorTab                                  <C-S-Left>
 PreviousLessonAction
@@ -2137,14 +2853,20 @@ ProblemsView.SortFoldersFirst
 ProblemsView.ToolWindow.SecondaryActions
 ProblemsView.ToolWindow.Toolbar
 ProblemsView.ToolWindow.TreePopup
+ProductivityFeatures
 ProductivityGuide
+Profiler
 Profiler.ExcludeCallAction
 Profiler.ExcludeSubTreeAction
 Profiler.FocusOnCallAction
 Profiler.FocusOnSubtreeAction
+Profiler.OpenBackTracesAction
+Profiler.OpenMergedCalleesAction
+Profiler.OpenTreesInNewTabGroup
+Profiler.RevealSnapshotAction
 Profiler.TransformMainTreeGroup
 ProfilerActions
-ProfileRunClass
+ProjectFromVersionControl
 ProjectView.AbbreviatePackageNames
 ProjectView.AutoscrollFromSource
 ProjectView.AutoscrollToSource
@@ -2155,12 +2877,17 @@ ProjectView.FlattenPackages
 ProjectView.FoldersAlwaysOnTop
 ProjectView.HideEmptyMiddlePackages
 ProjectView.ManualOrder
+ProjectView.OpenDirectoriesWithSingleClick
 ProjectView.OpenInPreviewTab
 ProjectView.ShowExcludedFiles
 ProjectView.ShowLibraryContents
 ProjectView.ShowMembers
 ProjectView.ShowModules
+ProjectView.ShowScratchesAndConsoles
 ProjectView.ShowVisibilityIcons
+ProjectView.SortByName
+ProjectView.SortByTimeAscending
+ProjectView.SortByTimeDescending
 ProjectView.SortByType
 ProjectView.ToolWindow.Appearance.Actions
 ProjectView.ToolWindow.SecondaryActions
@@ -2172,10 +2899,13 @@ ProjectViewPopupMenuModifyGroup
 ProjectViewPopupMenuRefactoringGroup
 ProjectViewPopupMenuRunGroup
 ProjectViewPopupMenuSettingsGroup
+ProjectViewTabToolbar
 ProjectViewToolbar
 ProjectWidget.Actions
+PromptLog.CleanUp
+PromptLog.CleanUpAll
+PromptLog.OpenLog
 prototext.InsertSchemaDirective
-PsdProjectStructureActions
 PsiViewer
 PsiViewerForContext
 PublishGroup
@@ -2187,9 +2917,33 @@ PublishGroup.DownloadFrom
 PublishGroup.SyncLocalVsRemote
 PublishGroup.SyncLocalVsRemoteWith
 PublishGroup.Upload
+PublishGroup.UploadAllOpenFiles
+PublishGroup.UploadAllOpenFilesTo
 PublishGroup.UploadTo                              <M-A-S-X>
 PublishGroupPopupMenu
+Pwa.Toolbar.Actions
+Qodana.AddQodanaToCiAction
+Qodana.ClearQodanaCacheAction
+Qodana.NewInspectionKts
+Qodana.OpenQodanaCloudReportAction
+Qodana.OpenQodanaCloudSettingsAction
+Qodana.OpenReportAction
+Qodana.ProblemsView
+Qodana.ProblemsView.Link
+Qodana.ProblemsView.Login
+Qodana.ProblemsView.OpenWebUI
+Qodana.ProblemsView.Options
+Qodana.ProblemsView.OtherActions
+Qodana.ProblemsView.RefreshReportAction
+Qodana.ProblemsView.ShowPreview
+Qodana.ProblemsViewCloseReportAction
+Qodana.ProblemTreeActionGroup
+Qodana.RunQodanaAction
 Qodana.SarifFileReportAction
+Qodana.ShowBrowserPage
+Qodana.ShowBuildPage
+Qodana.ShowReportGroup
+QuarkusOpenDevUI
 QueryExecution.Settings
 QuickActionPopup                                   <M-A-CR>
 QuickActions
@@ -2210,10 +2964,14 @@ ReactExtractComponentAction
 ReactFunctionToClassComponentAction
 Read.V8.Log.In.House
 RearrangeCode
+ReBulkReverseEngineering
 RecentChangedFiles
 RecentChanges                                      <A-S-C>
 RecentFiles                                        <M-E>
 RecentLocations                                    <M-S-E>
+RecentProjectListGroup
+RecoverCachesFromLog
+RedesignedRunConfigurationSelector
 refactoring.extract.dependency                     <M-A-M>
 refactoring.introduce.property                     <M-A-V>
 RefactoringMenu
@@ -2223,28 +2981,37 @@ RefactoringMenu4
 RefactoringMenuRenameFile
 Refactorings.QuickListPopupAction                  <C-T>
 ReformatCode                                       <M-A-L>
+ReformatWithPrettierAction                         <M-A-S-P>
 Refresh                                            <M-R>
-RefreshLinkedCppProjects
 Register
+RegistrationActions
 RemoteExternalToolsGroup
 RemoteHost.NewGroup
 RemoteHost.NewRemoteItem
 RemoteHostView.CopyPaths                           <M-S-C>
 RemoteHostView.CreateFile
+RemoteHostView.CreateFolder
 RemoteHostView.EditRemoteFile
-RemoteHostView.EditSource                          <F4>
+RemoteHostView.EditSource                          <M-Down> <F4>
 RemoteHostView.Rename                              <S-F6>
 RemoteHostView.SetPermissions
+RemoteHostView.ToggleExclusion
 RemoteHostViewPopupMenu
 RemoteServers.AddCloudConnectionGroup
 RemoteServers.ChooseServerDeployment
+RemoteServers.ChooseServerDeploymentWithDebug
 RemoteServers.ConnectServer
 RemoteServers.DisconnectServer
+RemoteServers.EditDeploymentConfig
+RemoteServers.EditServerConfig                     <S-F4>
 RemoteServersViewPopup
 RemoteServersViewToolbar
 RemoteServersViewToolbar.Top
 RemoveBom
 RemoveBom.Group
+RemoveFromFlywayIgnore
+RemoveFromLiquibaseIgnore
+RemoveLiquibaseChangesActionGroup
 RenameAttributeAction
 RenameElement                                      <S-F6>
 RenameFile
@@ -2255,15 +3022,15 @@ ReplaceAttributeWithTagAction
 ReplaceInPath                                      <M-S-R>
 ReplaceMethodWithMethodObject
 ReplaceTagWithAttributeAction
+ReportFeedbackAction
 ReportProblem
 RepositoryChangesBrowserToolbar
 Rerun                                              <M-R>
 RerunFailedTests
 RerunTests                                         <M-C-R> <A-S-R>
-ResetColumnsWidth                                  <M-A-S-Up>
+ResetColumnsWidth                                  <A-C-Up>
+ResetIdeScaleAction                                <A-C-0>
 ResetLearningProgressAction
-ResetToMySettings
-ResetToTheirsSettings
 ResetWindowsDefenderNotification
 ResizeToolWindowDown                               <A-C-Down>
 ResizeToolWindowGroup
@@ -2272,17 +3039,16 @@ ResizeToolWindowRight                              <A-C-Right>
 ResizeToolWindowUp                                 <A-C-Up>
 Resolve
 ResolveAll
-ResourceExplorer
-ResourceExplorer.open
-ResourceExplorer.show                              <M-S-T>
-ResourceExplorer.webp
+RestartEsLintServiceAction
 RestartIde
 RestartLessonAction
 RESTClient.ConvertToNew
 RESTClient.RequestFromLegacyFiles
+RESTClient.ShowHistory
 RestoreDefaultExtensionScripts
 RestoreDefaultLayout                               <S-F12>
 RestoreDefaultSettings
+RestoreFactoryDefaultLayout
 RestoreFontPreviewTextAction
 Resume                                             <M-A-R> <F9>
 RevealGroup
@@ -2291,12 +3057,14 @@ ReverteOverrideFileTypeAction
 RevertUnchanged
 RevisionGraph
 RightToolbarSideGroup
-RightToolbarSideGroupXamarin
 Run                                                <C-R>
 RunAnything
+runCaptureSnapshot
 RunClass                                           <C-S-R>
 RunConfiguration
+RunConfigurationsActionGroup
 RunConfigurationTemplatesForNewProjects
+RunContextExecutorsGroup
 RunContextGroup
 RunContextGroupInner
 RunContextGroupMore
@@ -2308,7 +3076,6 @@ RunDashboard.CopyConfiguration                     <M-D>
 RunDashboard.Debug                                 <C-S-D>
 RunDashboard.EditConfiguration                     <S-F4>
 RunDashboard.Filter
-RunDashboard.GroupBy
 RunDashboard.GroupByStatus
 RunDashboard.GroupByType
 RunDashboard.GroupConfigurations
@@ -2320,11 +3087,13 @@ RunDashboard.RestoreHiddenConfigurations
 RunDashboard.Run                                   <C-S-R>
 RunDashboard.Stop                                  <M-F2>
 RunDashboard.UngroupConfigurations                 <Del> <BS> <M-BS>
+RunDashboard.ViewOptions
 RunDashboardContentToolbar
 RunDashboardPopup
 RunInspection                                      <M-A-S-I>
 RunInspectionOn
 RunJsbtTask                                        <A-F11>
+RunLiquibaseUpdate
 RunMenu
 Runner.CloseAllUnpinnedViews
 Runner.CloseAllViews
@@ -2341,18 +3110,21 @@ Runner.View.Toolbar
 RunnerActions
 RunnerActionsTouchbar
 RunnerLayoutActions
-RunningDevices
-runShellFileAction                                 <M-S-F10>
-RunTargetAction                                    <M-S-F10>
+runShellFileAction                                 <C-S-R>
+RunTab.ProfileActions
+RunTab.TopToolbar
+RunTab.TopToolbar.More
+RunTab.TopToolbar.Old
 RunTestGroup
+RuntimeErrorExplanationAction
 RunToCursor                                        <A-F9> Force touch
 RunToolbarActionsGroup
 RunToolbarAdditionalProcessActions
 RunToolbarDebuggerAdditionalActions
-RunToolbarDebugMoreActionGroupName
 RunToolbarDebugMoreActionSubGroupName
 RunToolbarEditConfigurationAction
 RunToolbarHotSwapAction
+RunToolbarMainActionGroup
 RunToolbarMainActionsGroup
 RunToolbarMainMoreActionGroup
 RunToolbarMainMultipleStopAction
@@ -2371,20 +3143,20 @@ RunToolbarProfileMoreActionSubGroupName
 RunToolbarRemoveSlotAction
 RunToolbarRerunAction
 RunToolbarResumeAction
+RunToolbarRollbackToPrevious
 RunToolbarRunConfigurationsAction
 RunToolbarShowHidePopupAction
 RunToolbarShowToolWindowTab
 RunToolbarSlotContextMenuGroup
 RunToolbarStopAction
-RunToolbarWidgetAction
-RunToolbarWidgetCustomizableActionGroup
-RunWithDropDown
+RunToolbarTopLevelExecutorActionGroup
 SafeDelete                                         <M-Del>
 SaveAll                                            <M-S>
 SaveAsNewFormat
 SaveAsTemplate
 SaveDocument
 SaveFileAsTemplate
+SaveProjectAsTemplate
 ScopeView.EditScopes
 ScopeViewPopupMenu
 Scratch.ChangeLanguage
@@ -2402,6 +3174,8 @@ ScrollPane-unitScrollRight
 ScrollPane-unitScrollUp
 ScrollPaneActions
 ScrollTreeToCenter                                 <C-L>
+search.everywhere.preview.close
+Search.Everywhere.Preview.Close
 SearchEverywhere
 SearchEverywhere.CompleteCommand                   <Tab>
 SearchEverywhere.NavigateToNextGroup               <Pagedown> <M-Down>
@@ -2418,102 +3192,137 @@ SegmentedVcsControlAction
 SelectAllOccurrences                               <M-C-G>
 SelectIn                                           <A-F1>
 SelectInProjectView
+SelectInRemoteHost
 SelectNextOccurrence                               <C-G>
 SelectVirtualTemplateElement                       <A-S-O>
 SendEOF                                            <M-D>
 SendFeedback
-SendToFavoritesGroup
 Servers.Deploy
+Servers.DeployWithDebug
 Servers.Undeploy
+ServersToolWindowToolbar
 ServiceView.ActivateDatabaseServiceViewContributor
 ServiceView.ActivateDefaultRemoteServersServiceViewContributor
+ServiceView.ActivateDockerMainServiceViewContributor
 ServiceView.ActivateDockerRegistryServiceViewContributor
-ServiceView.ActivateDockerServiceViewContributor
+ServiceView.ActivateKubernetesServiceViewContributor
 ServiceView.ActivateRunDashboardServiceViewContributor
 ServiceView.ActivateSshServiceViewContributor
 ServiceView.AddService                             <M-N> <C-CR>
-ServiceView.Filter
-ServiceView.GroupBy
+ServiceView.ConfigureServices
 ServiceView.GroupByContributor                     <C-T>
-ServiceView.GroupByServiceGroups                   <C-P>
 ServiceView.JumpToServices                         <M-Up> <A-Home>
 ServiceView.OpenEachInNewTab
 ServiceView.OpenInNewTab
 ServiceView.OpenInNewTabGroup
+ServiceView.OpenInToolWindow
+ServiceView.SelectActiveService
 ServiceView.ShowServices                           <M-S-T>
 ServiceView.SplitByType
+ServiceView.ViewOptions
 ServiceViewItemPopup
 ServiceViewItemPopupGroup
 ServiceViewItemToolbar
 ServiceViewItemToolbarGroup
 ServiceViewTreeToolbar
+Session.Close
+Session.CloseAll
 Session.Rename                                     <S-F6>
 SetJobsForChangeList
+SetLiquibaseContext
+SetLiquibaseLabel
 SetShortcutAction                                  <A-CR>
 SettingsEntryPoint
 SettingsEntryPointGroup
 SettingsSync
 settingsSync.history
-settingsSync.manualUpdate
 settingsSync.troubleShoot
+SettingsSyncOpenSettingsAction
+SettingsSyncSeparator
 SettingsSyncStatusAction
 SeverityEditorDialog
 SharedIndexes.DumpSharedIndex
 Shelve.KeymapGroup
 ShelveChanges.UnshelveWithDialog                   <M-S-U>
-ShelvedChanges.CleanMarkedToDelete
 ShelvedChanges.ImportPatches
 ShelvedChanges.Rename                              <F2> <S-F6>
 ShelvedChanges.Restore
+ShelvedChanges.ShowHideDeleted
 ShelvedChangesPopupMenu
 ShelvedChangesToolbar
+ShelvedChangesToolbar.ViewOptions
 ShGenerateForLoop
 ShGenerateGroup
 ShGenerateUntilLoop
 ShGenerateWhileLoop
 Show.Current.Revision
+ShowAnnotateOperationsPopupGroup
+ShowAppliedStylesAction
 ShowBackwardPackageDeps
+ShowBeansDiagramAction
+ShowBeansFromLibrariesAction
+ShowBeansFromTestsAction
+ShowBeansModulesAction
+ShowBeansSidePanelAction
 ShowBlankDiffWindow
 ShowBookmarks                                      <M-F3>
 ShowColorPicker
 ShowContent                                        <C-S-Down>
 ShowDependenciesOnTarget
+ShowDiscoveredTests
 ShowErrorDescription                               <M-F1>
 ShowExecutionPoint                                 <A-F10>
 ShowExperiments
-ShowExperiments_on_host
+ShowFilePath                                       <M-A-F12>
 ShowFilterPopup                                    <A-C-F>
 ShowFontsUsedByEditor
+ShowGruntTasks
+ShowGulpTasks
 ShowGutterIconsSettings
+ShowHoverInfo
 ShowIntentionActions                               <A-CR>
 ShowIntentionsGroup
+ShowJsbtTasks
+ShowKotlinBytecode
+ShowLearnPanel
 ShowLiveRunConfigurations
 ShowLog
+ShowMembersInNavigationBar
 ShowModulesDependencies
 ShowNavBar                                         <M-Up> <A-Home>
+ShowNpmScripts
 ShowPackageCycles
 ShowPackageDeps
 ShowPackageDepsGroup
 ShowParameterHintsSettings
+ShowPermissionsAction
 ShowPopupMenu
 ShowProcessWindow
-ShowProjectedHostSettings
 ShowProjectStructureSettings                       <M-;>
 ShowRecentFindUsagesGroup
+ShowRecentTests                                    <M-S-;>
 ShowReformatFileDialog                             <M-A-S-L>
 ShowRegistry
-ShowRegistry_on_host
 ShowSearchHistory                                  <A-Down>
 ShowSettings                                       <M-,>
 ShowSettingsAndFindUsages                          <M-A-S-F7>
 ShowSettingsWithAddedPattern
+ShowSiblings
+ShowSQLLog
 ShowTips
+ShowTrustProjectDialog
 ShowTypeBookmarks                                  <M-A-F3>
+ShowUmlDiagram                                     <M-A-S-U>
+ShowUmlDiagramPopup                                <M-A-U>
 ShowUsages                                         <M-A-F7>
+ShowWholeProjectMicroservicesDiagram
+ShutdownCodeWithMe
 SilentCodeCleanup
+SingleJumpToCursorAction
 SingleUserFollowAction                             <A-C-S-Y>
 SliceBackward
 SliceForward
+smart.update
 SmartSelect                                        <A-Up>
 SmartStepInto                                      <S-F7>
 SmartTypeCompletion                                <C-S- >
@@ -2524,45 +3333,81 @@ space.review.changes.popup
 space.review.changes.toolbar
 space.review.commits.popup
 Space.Review.CreateDiffComment                     <M-S-X>
+space.review.diff.settings.discussions.visibility
 Space.Review.MarkChangesRead
 Space.Review.MarkChangesUnread
 SpaceGroup
+SpaceShowReviewsAction
 SpaceVcsHistoryContextMenu
 SpaceVcsHistoryToolbar
 SpaceVcsLogContextMenu
+SpeedSearch                                        <M-F>
+SplitChooser                                       <A-S-CR>
+SplitChooser.Actions
+SplitChooser.Duplicate                             <M-CR>
+SplitChooser.Exit                                  <Esc>
+SplitChooser.NextWindow                            <Tab>
+SplitChooser.PreviousWindow                        <S-Tab>
+SplitChooser.Split                                 <CR>
+SplitChooser.SplitCenter                           < >
+SplitChooser.SplitDown                             <Down> <C-N>
+SplitChooser.SplitLeft                             <Left> <C-B>
+SplitChooser.SplitRight                            <Right> <C-F>
+SplitChooser.SplitTop                              <Up> <C-P>
 SplitHorizontally
 SplitVertically
 Spring.Beans.Generate.Action
+Spring.Beans.Generate.Autowiring.Constructor.Dependency.Action
+Spring.Beans.Generate.Autowiring.Setter.Dependency.Action
 Spring.Beans.Generate.Constructor.Dependency.Action
 Spring.Beans.Generate.Setter.Dependency.Action
 Spring.Beans.Generate.Testing.Dependency.Action
+Spring.Beans.View.Configuration.Implicit
+Spring.Beans.View.Configuration.Infrastructure
+Spring.Boot.Generate.Starters.Action
 Spring.Create.Context.File
+Spring.Events.Generate.Listener
 SpringBootApplicationUrlPathEditAction
 SpringChangeActiveProfiles
+SpringConfigurationCheckAction
 SpringGenerateGroup
+SpringRepositoryViewShowMembers
 sql.ChangeDialect
 sql.ChangeDialect.toolbar
-Sql.EditParameter                                  <F4>
+Sql.EditParameter                                  <M-Down> <F4>
 sql.ExtractFunctionAction                          <M-A-M>
 sql.ExtractNamedQueryAction
 sql.IntroduceAliasAction
+sql.SelectCurrentStatement
+sql.SelectInDatabaseView                           <A-S-B>
 SqlGenerateGroup
 StandardMacroActions
 start.stop.timer
 Start.Use.Vcs
+StartProfileGroup
 StartStopMacroRecording
+StatisticCollectorAction
+StatisticsPanel.Show
+StatisticsPanel.Show.Compact
+StatisticsPanel.Show.Detailed
+StatisticsPanel.Show.Off
+StatusTextModeAction
 StepInto                                           <F7>
 StepOut                                            <S-F8>
 StepOver                                           <F8>
 Stop                                               <M-F2>
 StopBackgroundProcesses                            <M-S-F2>
-StopWithDropDown
+StopForwardingAction
 StoreDefaultLayout
+StoreNewLayout
 StreamTracerAction
 StretchSplitToBottom
 StretchSplitToLeft
 StretchSplitToRight
 StretchSplitToTop
+StructuralSearchActions
+StructuralSearchPlugin.StructuralReplaceAction
+StructuralSearchPlugin.StructuralSearchAction
 StructureViewCompileGroup
 StructureViewPopupMenu
 Stylelint.Fix
@@ -2581,6 +3426,8 @@ Subversion.Resolve
 Subversion.SetProperty
 Subversion.Share
 Subversion.ShareWholeProject
+Subversion.ShowProperties
+Subversion.TogglePropertiesDiff
 Subversion.Unlock
 SubversionFilePopupGroup
 SubversionGroup
@@ -2589,12 +3436,20 @@ SuppressFixes
 SurroundWith                                       <M-A-T>
 SurroundWithEmmet
 SurroundWithLiveTemplate                           <M-A-J>
-Svn.RefreshWorkingCopies                           <M-F5>
+Svn.RefreshWorkingCopies                           <M-R>
+Svn.Show.Working.Copies
 Svn.WorkingCopiesView.Toolbar
+swagger.GutterGenerateActions
 SwapSidesInDiffWindow
 SwapThreeWayColorModeInDiffWindow
+SwCopyJsonSchemaCoordinatesAction
+SwDynamicSwitchPreviewProviderAction
+SwEditorAutoScrollPreviewToggleAction
+SwEditorHoverActions
+SwEditorReloadPageAction
 SwGenerateJsonSelfContainedSpecificationAction
 SwGenerateYamlSelfContainedSpecificationAction
+SwitchCoverage                                     <M-A-F6>
 Switcher                                           <C-Tab> <C-S-Tab>
 SwitcherAndRecentFiles
 SwitcherBackward
@@ -2604,10 +3459,11 @@ SwitcherNextProblem                                <F2>
 SwitcherPreviousProblem                            <S-F2>
 SwitcherRecentEditedChangedToggleCheckBox          <M-E>
 SwitchFileBasedIndexStorageAction
-SwMarkFileAsSpecificationAction
+SwitchIdeScaleAction
+SwOpenInjectedJsonSchemaAction
+SwOpenJsonSchemaAction
 Synchronize                                        <M-A-Y>
 SynchronizeCurrentFile
-SyncSettings
 Table-scrollDownChangeSelection                    <Pagedown>
 Table-scrollDownExtendSelection                    <S-Pagedown>
 Table-scrollUpChangeSelection                      <Pageup>
@@ -2626,6 +3482,12 @@ Table-selectPreviousRow                            <Up> <C-P>
 Table-selectPreviousRowExtendSelection             <S-Up>
 Table-startEditing                                 <F2>
 TableActions
+TableResult.GrowSelection                          <A-Up>
+TableResult.SelectAllOccurrences                   <M-C-G>
+TableResult.SelectColumn                           <A-Up>
+TableResult.SelectNextOccurrence                   <C-G>
+TableResult.ShrinkSelection                        <A-Down>
+TableResult.UnselectPreviousOccurrence             <C-S-G>
 TabList
 TabsActions
 task.actions
@@ -2643,42 +3505,70 @@ tasks.switch                                       <A-S-T>
 tasks.time.tracking
 tasks.toolbar
 TechnicalSupport
+Telepresence.ConnectInterception
+Telepresence.CreateInterception
+Telepresence.CreateInterceptionFromList
+Telepresence.LeaveInterception
+Telepresence.Quit
 TemplateParametersNavigation
 TemplateProjectProperties
 TemplateProjectStructure
 Terminal.ClearBuffer                               <M-L> <M-K>
+Terminal.ClearPrompt                               <C-C>
+Terminal.CloseSession                              <C-D>
+Terminal.CloseTab                                  <M-W>
+Terminal.CommandCompletion                         <Tab>
+Terminal.CopyBlock                                 <M-C>
 Terminal.CopySelectedText                          <M-C> <M-Ins>
+Terminal.DeletePreviousWord                        <C-W>
+Terminal.Escape                                    <Esc>
+Terminal.ExpandBlockSelectionAbove                 <S-Up>
+Terminal.ExpandBlockSelectionBelow                 <S-Down>
+Terminal.Find                                      <M-F>
+Terminal.InsertInlineCompletionItem                <Right>
 Terminal.MoveToEditor
 Terminal.MoveToolWindowTabLeft
 Terminal.MoveToolWindowTabRight
+Terminal.NewTab                                    <M-T>
 Terminal.NextSplitter                              <A-Tab>
 Terminal.OpenInTerminal
+Terminal.OutputContextMenu
 Terminal.Paste                                     <M-V> <S-Ins>
 Terminal.PrevSplitter                              <A-S-Tab>
+Terminal.PromptContextMenu
 Terminal.RenameSession
-Terminal.SelectAll
+Terminal.SearchInCommandHistory                    <C-R>
+Terminal.SelectAll                                 <M-A>
+Terminal.SelectBlockAbove                          <Up> <M-Up>
+Terminal.SelectBlockBelow                          <Down>
+Terminal.SelectLastBlock                           <M-Up>
+Terminal.SelectPrompt                              <M-Down>
+Terminal.Share
+Terminal.ShowDocumentation                         <F1> <C-J> button=2 clickCount=1 modifiers=128
 Terminal.SmartCommandExecution.Debug               <M-S-CR>
 Terminal.SmartCommandExecution.Run                 <M-CR>
 Terminal.SplitHorizontally
 Terminal.SplitVertically
+Terminal.StopSharing
 Terminal.SwitchFocusToEditor                       <Esc>
 TerminalDecreaseFontSize
 TerminalIncreaseFontSize
 TerminalNewPredefinedSession
-TerminalNewSession
 TerminalResetFontSize
+TerminalShareGroup
 TerminalToolwindowActionGroup
-TestData.Navigate                                  <M-A-Home>
 TestMoveRefactiringAction
 TestTreePopupMenu
 TextComponent.ClearAction
+TextEditorWithPreview.Layout.EditorAndPreview
+TextEditorWithPreview.Layout.EditorOnly
+TextEditorWithPreview.Layout.PreviewOnly
+TextEditorWithPreview.LayoutGroup
+TextEditorWithPreview.SplitGroup
+TextEditorWithPreview.SplitHorizontally
+TextEditorWithPreview.SplitVertically
 TextSearchAction                                   <M-A-S-E>
 TextViewerEditorPopupMenu
-ThinClientCodeWithMeMainGroup
-ThinClientCompletionLatencyReport
-ThinClientDisconnect
-ThinClientVersionMismatch
-ThinClientWeighingNewActionGroup
 TimeLapseView
 TodoMainGroup
 TodoViewGroupByFlattenPackage                      <C-F>
@@ -2719,14 +3609,19 @@ ToggleBookmarkT
 ToggleBookmarkU
 ToggleBookmarkV
 ToggleBookmarkW
+ToggleBookmarkWithMnemonic                         <A-F3>
 ToggleBookmarkX
 ToggleBookmarkY
 ToggleBookmarkZ
+ToggleBreakpointAction
 ToggleBreakpointEnabled
+ToggleCompactMode
 ToggleCompletionHintsAction
 ToggleContentUiTypeMode
+ToggleCreateChangeListForGuestChanges
 ToggleDistractionFreeMode
 ToggleDockMode
+ToggleFieldBreakpoint
 ToggleFindInSelection                              <A-C-E>
 ToggleFloatingMode
 ToggleFullScreen                                   <M-C-F>
@@ -2734,27 +3629,37 @@ ToggleFullScreenGroup
 ToggleInlayHintsGloballyAction
 ToggleInlineHintsAction
 ToggleLineBreakpoint                               <M-F8>
+ToggleMethodBreakpoint
+ToggleMinimap
+ToggleNodeCoreCodingAssistanceAction
 TogglePinnedMode
 TogglePopupHints
 TogglePowerSave
+TogglePresentationAssistantAction
 TogglePresentationMode
-ToggleProjectedMainFrameVisibility
 ToggleReadOnlyAttribute
 ToggleRenderedDocPresentation                      <A-C-Q>
 ToggleRenderedDocPresentationForAll
 ToggleSideMode
 ToggleTemporaryLineBreakpoint                      <M-A-S-F8>
 ToggleThreeSideInBlankDiffWindow
+ToggleUnusedState
 ToggleWindowedMode
 ToggleZenMode
 ToolbarFindGroup
 ToolbarMakeGroup
+ToolbarPopupActions
+ToolbarPopupActions.MainToolbarNewUI
 ToolbarRunGroup
 ToolsBasicGroup
 ToolsMenu
+ToolsMenu.Services
 ToolsXmlGroup
+ToolsXmlGroupEx
 ToolWindowContextMenu
 ToolWindowsGroup
+TopStripeActionGroup
+TopStripeEnableAction
 TouchBar
 TouchBarDebug
 TouchBarDebug.ForceStepButtons
@@ -2807,16 +3712,19 @@ TypeHierarchyPopupMenu
 TypeScript.Enable.Service
 TypeScript.Include.Sources
 TypeScript.Restart.Service
+TypeScriptAddEnumTextInlayAction
 TypeScriptExtractTypeAlias
 UiDebugger
 UIToggleActions
 Uml.Analyze
+Uml.CollapseNodes                                  <C>
 UML.DefaultGraphPopup
 UML.EditorGroup
-UML.Find                                           <M-F> <A-F3>
+Uml.ExpandNodes                                    <E>
+UML.Find                                           <M-F>
 UML.Group
 UML.Group.Simple
-Uml.NewElement                                     <A-Ins>
+Uml.NewElement                                     <M-N> <C-CR>
 Uml.NewGroup
 Uml.NodeCellEditorPopup
 Uml.NodeCellEditorPopup.GoTo
@@ -2825,13 +3733,14 @@ Uml.NodeIntentions                                 <A-CR>
 Uml.PsiElement.Actions
 Uml.Refactoring
 UML.SaveDiagram
+UML.ShowChanges                                    <M-A-S-D>
+Uml.ShowDiff                                       <M-S-D>
+UML.ShowStructure                                  <M-F12>
 UML.SourceActionsGroup
 Uml.SourceActionsGroup.GoTo
 Uml.SourceActionsGroup.QuickActions
 UnattendedHostDropdownGroup
 UnattendedHostImportantActionsGroup
-UnattendedHostMenuGroup
-UnattendedHostMenuLabel
 UndockMode
 UnmarkGeneratedSourceRoot
 UnmarkRoot
@@ -2845,9 +3754,8 @@ Unwrap                                             <M-S-Del>
 UnwrapTagAction
 UpdateActionGroup
 UpdateCopyright
+UpdateEntryPointGroup
 UpdateFiles
-UpdateIdeFromSources
-UpdateIdeFromSourcesSettings
 UpdateRunningApplication                           <M-F10>
 UsageFiltering.GeneratedCode
 UsageFiltering.Imports                             <C-I>
@@ -2859,7 +3767,7 @@ UsageGrouping.DirectoryStructure                   <C-D>
 UsageGrouping.FileStructure                        <C-S>
 UsageGrouping.FlattenModules                       <C-O>
 UsageGrouping.Module                               <C-M>
-UsageGrouping.Package                              <M-A-P>
+UsageGrouping.Package                              <C-P>
 UsageGrouping.Scope
 UsageGrouping.UsageType                            <C-T>
 UsageGroupingActionGroup
@@ -2872,15 +3780,29 @@ UsageView.ShowRecentFindUsages                     <A-Down>
 v8.profiling
 ValidateJsp
 ValidateXml
+Vcs.ApplySelectedChanges
 Vcs.Browse
 Vcs.CheckinProjectMenu
 Vcs.CheckinProjectToolbar
 Vcs.CherryPick
+Vcs.CherryPick.KeymapGroup
 Vcs.Commit.PrimaryCommitActions
 Vcs.CommitExecutor.Actions
 Vcs.CopyCommitSubjectAction
 Vcs.CopyRevisionNumberAction                       <M-A-S-C>
-Vcs.EditSource                                     <F4>
+Vcs.Diff.Commit.KeymapGroup
+Vcs.Diff.EditorTabs.Group
+Vcs.Diff.EnableDisableCombinedDiff
+Vcs.Diff.ExcludeChangedLinesFromCommit
+Vcs.Diff.IncludeChangedLinesIntoCommit
+Vcs.Diff.IncludeWholeChangedLinesIntoCommit
+Vcs.Diff.KeymapGroup
+Vcs.Diff.ShowDiffInEditorTab
+Vcs.Diff.ShowDiffInNewWindow
+Vcs.Diff.ToggleDiffAligningMode
+Vcs.Diff.ToggleSearchInChanges
+Vcs.EditSource                                     <M-Down> <F4>
+Vcs.ExplainCommit
 Vcs.FileHistory.ContextMenu
 Vcs.FileHistory.PresentationSettings
 Vcs.FileHistory.Toolbar
@@ -2889,34 +3811,55 @@ Vcs.History
 Vcs.Import
 Vcs.IntegrateProject
 Vcs.KeymapGroup
+Vcs.LLMCommitMessageAction
+Vcs.LLMRewordCommitAction
 Vcs.Log.AlignLabels
 Vcs.Log.AnnotateRevisionAction
 Vcs.Log.ChangesBrowser.Popup
 Vcs.Log.ChangesBrowser.PresentationSettings
 Vcs.Log.ChangesBrowser.Toolbar
+Vcs.Log.CollapseAll
 Vcs.Log.CompactReferencesView
 Vcs.Log.CompareRevisions
 Vcs.Log.ContextMenu
+Vcs.Log.Diff.Preview.Location
 Vcs.Log.EnableFilterByRegexAction
+Vcs.Log.ExpandAll
 Vcs.Log.FocusTextFilter                            <M-L>
-Vcs.Log.GetVersion
 Vcs.Log.GoToChild                                  <Left>
 Vcs.Log.GoToParent                                 <Right>
-Vcs.Log.GoToRef                                    <M-F> <A-F3>
+Vcs.Log.GoToRef                                    <M-F>
 Vcs.Log.HighlightersActionGroup
 Vcs.Log.IntelliSortChooser
+Vcs.Log.LayoutConfiguration
 Vcs.Log.MatchCaseAction
+Vcs.Log.MoveDiffPreviewToBottom
+Vcs.Log.MoveDiffPreviewToRight
+Vcs.Log.OpenAnotherTab
+Vcs.Log.OpenAnotherTabInEditor
+Vcs.Log.OpenRepositoryVersion
 Vcs.Log.PreferCommitDate
 Vcs.Log.PresentationSettings
-Vcs.Log.Refresh                                    <M-F5>
+Vcs.Log.Refresh                                    <M-R>
 Vcs.Log.ResumeIndexing
+Vcs.Log.ShowAllAffected                            <M-C-A>
+Vcs.Log.ShowChangesFromParents
+Vcs.Log.ShowDetailsAction
+Vcs.Log.ShowDiffPreview
+Vcs.Log.ShowLongEdges
+Vcs.Log.ShowOnlyAffectedChanges
+Vcs.Log.ShowRootsColumnAction
+Vcs.Log.ShowTagNames
+Vcs.Log.ShowTooltip                                <F1> <C-J> button=2 clickCount=1 modifiers=128
 Vcs.Log.TextFilterSettings
+Vcs.Log.ToggleColumns
 Vcs.Log.Toolbar
 Vcs.Log.Toolbar.Internal
 Vcs.Log.Toolbar.RightCorner
 Vcs.MainMenu
 Vcs.MessageActionGroup
 Vcs.MoveChangedLinesToChangelist                   <M-S-M>
+Vcs.OpenRepositoryVersion
 Vcs.Operations.Popup
 Vcs.Operations.Popup.Annotate
 Vcs.Operations.Popup.NonVcsAware
@@ -2929,33 +3872,49 @@ Vcs.Push.Force
 Vcs.Push.Simple
 Vcs.QuickListPopupAction                           <C-V>
 Vcs.ReformatCommitMessage                          <M-A-L>
-Vcs.RefreshFileHistory                             <M-F5>
+Vcs.RefreshFileHistory                             <M-R>
 Vcs.RepositoryChangesBrowserMenu
 Vcs.RepositoryChangesBrowserToolbar
+Vcs.RevertSelectedChanges
 Vcs.RollbackChangedLines                           <M-A-Z>
 Vcs.RunCommitChecks
 Vcs.SavedPatches.ChangesBrowser.ContextMenu
 Vcs.SavedPatches.ContextMenu
 Vcs.Shelf.Apply
 Vcs.Shelf.ChangesBrowser.ContextMenu
-Vcs.Shelf.Drop                                     <Del>
+Vcs.Shelf.Drop                                     <Del> <BS> <M-BS>
 Vcs.Shelf.Operations.ContextMenu
 Vcs.Shelf.Pop
 Vcs.Shelf.UnshelveChanges
 Vcs.Shelf.UnshelveChangesAndRemove
+Vcs.Show.Local.Changes
+Vcs.Show.Log
+Vcs.Show.Shelf
+Vcs.Show.Toolwindow.Tab
+Vcs.ShowConsoleTab
+Vcs.ShowDiffChangedLines
+Vcs.ShowDiffWithLocal
+Vcs.ShowDiffWithLocal.Before
 Vcs.ShowHistoryForBlock
+Vcs.ShowHistoryForRevision
+Vcs.ShowMessageHistory                             <C-M>
 Vcs.ShowTabbedFileHistory
 Vcs.Specific
+Vcs.ToggleAmendCommitMode                          <A-C-M>
+Vcs.Toolbar.ShowMoreActions
 Vcs.ToolbarWidget.CreateRepository
 Vcs.ToolbarWidget.ShareProject
+Vcs.ToolWindow.CreateRepository
 Vcs.UmlDiff
 Vcs.UpdateProject                                  <M-T>
 Vcs.VcsClone
+VcsActions.KeymapGroup
 VcsFileGroupPopup
 VcsGeneral.KeymapGroup
 VcsGlobalGroup
 VcsGroup
 VcsGroups
+VcsHistory.ShowAllAffected                         <M-C-A>
 VcsHistoryActionsGroup
 VcsHistoryActionsGroup.Toolbar
 VcsHistoryInternalGroup.Popup
@@ -2993,10 +3952,14 @@ VimFindActionIdAction
 VimPluginToggle
 VimShortcutKeyAction
 VisualizeSourceMap
+VueExtractComponentAction
 WD.RefreshCurrentRemoteFileAction
 WD.UploadCurrentRemoteFileAction                   <A-S-Q>
 WebDeployment.BrowseServers
+WebDeployment.Configuration
 WebDeployment.Options
+WebDeployment.ToggleAutoUpload
+WebOpenInAction                                    <A-F2>
 WebResourcesGroup
 WebServicesPlugin.CreateRestfulWebService
 WebServicesPlugin.CreateRestfulWebServiceClient
@@ -3005,19 +3968,26 @@ WelcomeScreen.ChangeProjectIcon
 WelcomeScreen.Configure
 WelcomeScreen.Configure.Export
 WelcomeScreen.Configure.Import
-WelcomeScreen.Configure.RestoreDefault
+WelcomeScreen.Configure.ProjectStructure
 WelcomeScreen.CopyProjectPath                      <M-S-C>
+WelcomeScreen.CreateNewProject
+WelcomeScreen.DevelopPlugins
 WelcomeScreen.Documentation
+WelcomeScreen.Documentation.IDEA
 WelcomeScreen.EditGroup
+WelcomeScreen.KeymapGroup
 WelcomeScreen.LearnIdeHelp
+WelcomeScreen.ManageLicense
 WelcomeScreen.MoveToGroup
 WelcomeScreen.NewGroup
 WelcomeScreen.OpenDirectoryProject
+WelcomeScreen.OpenProject
 WelcomeScreen.OpenSelected
 WelcomeScreen.Options
 WelcomeScreen.Plugins
 WelcomeScreen.QuickStart
 WelcomeScreen.QuickStart.EmptyState
+WelcomeScreen.QuickStart.IDEA
 WelcomeScreen.QuickStart.Platform
 WelcomeScreen.QuickStart.ProjectsState
 WelcomeScreen.RemoveSelected                       <Del> <BS> <M-BS>
@@ -3028,12 +3998,14 @@ WhatsNewAction
 WindowMenu
 WindowMode
 working.context
-WorkspaceModelGeneration
 WrapTagAction
 WrapTagContentsAction
 XDebugger.Actions
+XDebugger.Attach.Dialog.Settings
+XDebugger.Attach.Dialog.ShowOnlyMyProcessesToggleAction
 XDebugger.AttachGroup
 XDebugger.AttachToProcess                          <A-S-F5>
+XDebugger.Code.Toolbar
 XDebugger.CompareValueWithClipboard
 XDebugger.CopyName
 XDebugger.CopyValue                                <M-C>
@@ -3043,6 +4015,7 @@ XDebugger.Evaluate.Code.Fragment.Editor.Popup
 XDebugger.Evaluation.Dialog.Tree.Popup
 XDebugger.Frames.TopToolbar
 XDebugger.Frames.Tree.Popup
+XDebugger.Hover.Breakpoint.Context.Menu
 XDebugger.Inline
 XDebugger.Inspect
 XDebugger.Inspect.Tree.Popup
@@ -3056,8 +4029,10 @@ XDebugger.PinToTop
 XDebugger.PreviewTab
 XDebugger.RemoveAllWatches
 XDebugger.RemoveWatch                              <Del> <BS> <M-BS>
+XDebugger.RunToCursorInlayExtraActions
 XDebugger.Settings
 XDebugger.SetValue                                 <F2>
+XDebugger.Show.Breakpoints.Over.Line.Numbers
 XDebugger.SwitchWatchesInVariables
 XDebugger.ToggleEvaluateExpressionField
 XDebugger.ToggleSortValues
@@ -3067,6 +4042,7 @@ XDebugger.ToolWindow.TopToolbar3
 XDebugger.ToolWindow.TopToolbar3.Extra
 XDebugger.UnmuteOnStop
 XDebugger.ValueGroup
+XDebugger.ValueGroup.CopyJson
 XDebugger.Variables.Tree.Popup
 XDebugger.Variables.Tree.Toolbar
 XDebugger.Watches.Inline.Popup
@@ -3075,8 +4051,13 @@ XDebugger.Watches.Tree.Toolbar
 XmlGenerateToolsGroup
 XMLRefactoringMenu
 XPathView.Actions.Evaluate                         <M-A-X>
+XPathView.Actions.FindByExpression                 <M-A-X>
+XPathView.Actions.ShowPath                         <M-A-X>
 XPathView.EditorPopup
+XPathView.MainMenu.Search
 XPathView.XSLT.Associations
 XSD2Document
 ZoomCurrentWindow                                  <M-C-=>
+ZoomInIdeAction                                    <A-C-=>
+ZoomOutIdeAction                                   <A-C-->
 ```
